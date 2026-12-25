@@ -1,0 +1,175 @@
+{
+  "reglas": [
+    {
+      "id": "paso_principal",
+      "nombre": "Paso principal, de la puerta a la cama y a la mesa",
+      "valor": 75,
+      "unidad": "cm",
+      "minimo_aceptable": 60,
+      "explicacion": "Holgura. Con 60 cm pasa una persona; entre 75 y 90 cm se camina con comodidad.",
+      "fuente": "https://www.hola.com/decoracion/20260327887644/guia-medidas-clave-distancias-decoracion-casa-am/"
+    },
+    {
+      "id": "lateral_cama",
+      "nombre": "Hueco libre al lado de la cama",
+      "valor": 60,
+      "unidad": "cm",
+      "minimo_aceptable": 46,
+      "explicacion": "Holgura. Se exige en el lado por el que te levantas. Si la cama es individual y va pegada a la pared, no se aplica a ese lado. En camas grandes conviene llegar a 60 o más.",
+      "fuente": "https://www.homesandgardens.com/interior-design/bedrooms/an-expert-guide-to-bedroom-clearances-measurements-and-spacing"
+    },
+    {
+      "id": "pie_cama",
+      "nombre": "Hueco libre a los pies de la cama",
+      "valor": 75,
+      "unidad": "cm",
+      "minimo_aceptable": 50,
+      "explicacion": "Holgura. 50 cm es el mínimo que da Hola; Homes & Gardens recomienda de 61 a 76 cm con cama individual o pequeña de matrimonio. Si es también el paso principal, manda la regla de paso_principal.",
+      "fuente": "https://www.hola.com/decoracion/20230307227316/medidas-minimas-habitacion-mueble-basicos-am/"
+    },
+    {
+      "id": "frente_armario",
+      "nombre": "Hueco libre delante del armario",
+      "valor": 90,
+      "unidad": "cm",
+      "minimo_aceptable": 60,
+      "explicacion": "Holgura. 90 cm con puertas que se abren hacia fuera; 60 cm valen para correderas. Con puertas batientes, comprueba además que la hoja abierta no choca con nada.",
+      "fuente": "https://www.homesandgardens.com/interior-design/bedrooms/an-expert-guide-to-bedroom-clearances-measurements-and-spacing"
+    },
+    {
+      "id": "silla_retranqueo",
+      "nombre": "Hueco detrás de la mesa para sacar la silla",
+      "valor": 76,
+      "unidad": "cm",
+      "minimo_aceptable": 60,
+      "explicacion": "Holgura, medida desde el borde de la mesa. La fuente da 59 cm como mínimo (redondeado a 60) y 76 cm como cómodo. Si alguien tiene que pasar por detrás, suma el paso.",
+      "fuente": "https://www.houseplanshelper.com/desk-dimensions.html"
+    },
+    {
+      "id": "altura_escritorio",
+      "nombre": "Altura de la mesa",
+      "valor": 70,
+      "unidad": "cm",
+      "minimo_aceptable": 68,
+      "explicacion": "Objetivo, no holgura: más alto no es mejor. La nota técnica 242 del INSST da unos 70 cm para mesa fija y 68 como límite bajo de la regulable. Muchas mesas comerciales son más altas: se compensa subiendo la silla y poniendo reposapiés. Se ajusta con la altura de la persona.",
+      "fuente": "https://www.insst.es/InshtWeb/Contenidos/Documentacion/FichasTecnicas/NTP/Ficheros/201a300/ntp_242.pdf?o=7630"
+    },
+    {
+      "id": "distancia_monitor",
+      "nombre": "Distancia de los ojos a la pantalla",
+      "valor": 60,
+      "unidad": "cm",
+      "minimo_aceptable": 40,
+      "explicacion": "Objetivo. El INSST da de 40 a 75 cm como lo habitual en oficina y nunca menos de 30. Los 60 cm son criterio profesional dentro de ese rango. El borde superior, a la altura de los ojos o algo por debajo.",
+      "fuente": "https://www.insst.es/materias/riesgos/riesgos-ergonomicos/trabajo-con-ordenadores/faq"
+    },
+    {
+      "id": "altura_cuadro_centro",
+      "nombre": "Altura del centro de un cuadro",
+      "valor": 145,
+      "unidad": "cm",
+      "minimo_aceptable": null,
+      "explicacion": "Objetivo, no mínimo. Se mide del suelo al centro del cuadro. Encima de la cama o de un mueble no se aplica: usa separacion_cuadro_mueble.",
+      "fuente": "https://www.hola.com/decoracion/20260327887644/guia-medidas-clave-distancias-decoracion-casa-am/"
+    },
+    {
+      "id": "alfombra_margen_cama",
+      "nombre": "Alfombra que asoma por el lado de la cama",
+      "valor": 45,
+      "unidad": "cm",
+      "minimo_aceptable": 30,
+      "explicacion": "Objetivo. Unos 30 cm bastan con cama individual o pequeña de matrimonio; unos 45 cm con cama grande. Solo cuenta en los lados libres.",
+      "fuente": "https://www.houzz.com/magazine/11-area-rug-rules-and-how-to-break-them-stsetivw-vs~222609"
+    },
+    {
+      "id": "separacion_cuadro_mueble",
+      "nombre": "Separación entre un cuadro y el mueble de debajo",
+      "valor": 18,
+      "unidad": "cm",
+      "minimo_aceptable": 15,
+      "explicacion": "Objetivo. La fuente da entre 15 y 20 cm sobre cabecero, sofá o aparador.",
+      "fuente": "https://www.hola.com/decoracion/20260327887644/guia-medidas-clave-distancias-decoracion-casa-am/"
+    },
+    {
+      "id": "frente_cajones",
+      "nombre": "Hueco libre delante de una cómoda con cajones",
+      "valor": 75,
+      "unidad": "cm",
+      "minimo_aceptable": 70,
+      "explicacion": "Holgura entre la cama y la cómoda. La fuente, una guía de tienda, da de 70 a 80 cm. Comprueba aparte que el cajón abierto no choca con la cama.",
+      "fuente": "https://home.lazada.sg/drawer-dimensions-for-hdb-bedrooms-maximizing-storage-without-blocking-walkways-sg/"
+    },
+    {
+      "id": "fondo_escritorio",
+      "nombre": "Fondo de la mesa",
+      "valor": 80,
+      "unidad": "cm",
+      "minimo_aceptable": 60,
+      "explicacion": "Medida del mueble. La nota técnica 242 del INSST da 80 cm; 60 cm es el límite para un dormitorio pequeño y pide brazo de monitor (criterio profesional).",
+      "fuente": "https://www.insst.es/InshtWeb/Contenidos/Documentacion/FichasTecnicas/NTP/Ficheros/201a300/ntp_242.pdf?o=7630"
+    },
+    {
+      "id": "ancho_escritorio",
+      "nombre": "Ancho de la mesa",
+      "valor": 120,
+      "unidad": "cm",
+      "minimo_aceptable": 100,
+      "explicacion": "Medida del mueble. 120 cm según la nota técnica 242 del INSST; el mínimo de 100 cm lo da Hola para habitación juvenil. Con portátil abierto y monitor a la vez, conviene llegar a 140 (criterio profesional).",
+      "fuente": "https://www.insst.es/InshtWeb/Contenidos/Documentacion/FichasTecnicas/NTP/Ficheros/201a300/ntp_242.pdf?o=7630"
+    },
+    {
+      "id": "cortina_vuelo_lateral",
+      "nombre": "Barra de cortina que sobresale a cada lado",
+      "valor": 25,
+      "unidad": "cm",
+      "minimo_aceptable": 20,
+      "explicacion": "Objetivo. Deja la ventana despejada con la cortina abierta. La fuente da entre 20 y 30 cm.",
+      "fuente": "https://www.hola.com/decoracion/20260327887644/guia-medidas-clave-distancias-decoracion-casa-am/"
+    },
+    {
+      "id": "cortina_altura_marco",
+      "nombre": "Altura de la barra sobre el marco de la ventana",
+      "valor": 12,
+      "unidad": "cm",
+      "minimo_aceptable": 10,
+      "explicacion": "Objetivo. Entre 10 y 15 cm sobre el marco, o más cerca del techo si se puede.",
+      "fuente": "https://www.hola.com/decoracion/20260327887644/guia-medidas-clave-distancias-decoracion-casa-am/"
+    },
+    {
+      "id": "altura_mesilla",
+      "nombre": "Altura de la mesilla",
+      "valor": 60,
+      "unidad": "cm",
+      "minimo_aceptable": null,
+      "explicacion": "Objetivo. De 60 a 70 cm según la fuente, pero lo que manda es que quede a la altura del colchón.",
+      "fuente": "https://www.hola.com/decoracion/20260327887644/guia-medidas-clave-distancias-decoracion-casa-am/"
+    },
+    {
+      "id": "luz_estudio",
+      "nombre": "Luz sobre la mesa de estudio",
+      "valor": 500,
+      "unidad": "lux",
+      "minimo_aceptable": 300,
+      "explicacion": "Rango de 300 a 500 lux para trabajo con pantalla; apunta a 500 cuando leas en papel. Se mide sobre la mesa.",
+      "fuente": "https://issl.carm.es/wp-content/uploads/fd-176.pdf"
+    },
+    {
+      "id": "temperatura_luz_noche",
+      "nombre": "Tono de la luz de noche",
+      "valor": 2700,
+      "unidad": "K",
+      "minimo_aceptable": null,
+      "explicacion": "Es un máximo, no un mínimo: de noche, 2700 K o menos.",
+      "fuente": "https://lighting.philips.co.uk/consumer/inspiration/bedroom-lighting"
+    },
+    {
+      "id": "temperatura_luz_estudio",
+      "nombre": "Tono de la luz de estudio",
+      "valor": 4000,
+      "unidad": "K",
+      "minimo_aceptable": null,
+      "explicacion": "Objetivo para el día. La fuente da de 4000 a 5000 K para leer o estudiar. Mejor una lámpara regulable en tono, para bajarla por la noche.",
+      "fuente": "https://www.homesandgardens.com/life-design/lighting-temperature-basics"
+    }
+  ]
+}

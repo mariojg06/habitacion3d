@@ -1,0 +1,1354 @@
+{
+  "intro": "Soy tu diseñador de interiores. Con estas preguntas decido qué se mueve, qué se cambia y qué aspecto tendrá tu habitación. No hay respuestas buenas ni malas: contesta lo que haces de verdad, no lo que queda bien. Son 28 preguntas cortas y puedes dejar en blanco lo que no sepas.",
+  "secciones": [
+    {
+      "id": "uso",
+      "titulo": "Cómo usas la habitación",
+      "preguntas": [
+        {
+          "id": "actividades",
+          "texto": "Además de dormir, ¿qué haces de verdad en tu habitación?",
+          "ayuda": "Marca las 4 que más tiempo te ocupan, no las que te gustaría hacer.",
+          "tipo": "varias",
+          "max": 4,
+          "opciones": [
+            {
+              "id": "estudiar",
+              "texto": "Estudiar o programar",
+              "pesos": {
+                "minimal_oscuro": 1,
+                "japandi": 1,
+                "biblioteca": 1
+              }
+            },
+            {
+              "id": "jugar",
+              "texto": "Jugar en el ordenador",
+              "pesos": {
+                "gamer_sobrio": 3
+              }
+            },
+            {
+              "id": "leer",
+              "texto": "Leer en papel",
+              "pesos": {
+                "biblioteca": 3
+              }
+            },
+            {
+              "id": "series",
+              "texto": "Ver series, vídeos o pelis",
+              "pesos": {
+                "gamer_sobrio": 1,
+                "minimal_oscuro": 1
+              }
+            },
+            {
+              "id": "amigos",
+              "texto": "Estar con amigos o pareja",
+              "pesos": {
+                "mid_century": 1,
+                "mediterraneo": 1
+              }
+            },
+            {
+              "id": "videollamadas",
+              "texto": "Videollamadas o hablar por voz",
+              "pesos": {
+                "minimal_oscuro": 1,
+                "gamer_sobrio": 1
+              }
+            },
+            {
+              "id": "ejercicio",
+              "texto": "Hacer ejercicio",
+              "pesos": {
+                "industrial": 1,
+                "nordico": 1
+              }
+            },
+            {
+              "id": "nada",
+              "texto": "Tumbarme y desconectar",
+              "pesos": {
+                "japandi": 2,
+                "mediterraneo": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "horario_escritorio",
+          "texto": "¿Cuándo pasas más tiempo en el escritorio?",
+          "ayuda": "Decide dónde va la mesa respecto a la ventana y qué luz necesita.",
+          "tipo": "una",
+          "opciones": [
+            {
+              "id": "manana",
+              "texto": "Por la mañana",
+              "pesos": {
+                "nordico": 1,
+                "mediterraneo": 1
+              }
+            },
+            {
+              "id": "tarde",
+              "texto": "Por la tarde, con luz del día",
+              "pesos": {}
+            },
+            {
+              "id": "noche",
+              "texto": "Por la noche, hasta poco antes de dormir",
+              "pesos": {
+                "minimal_oscuro": 1,
+                "gamer_sobrio": 1
+              }
+            },
+            {
+              "id": "todo",
+              "texto": "Casi todo el día",
+              "pesos": {}
+            },
+            {
+              "id": "poco",
+              "texto": "Poco: suelo irme a otro sitio",
+              "pesos": {
+                "japandi": 1,
+                "mediterraneo": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "equipo_mesa",
+          "texto": "Si usas portátil y sobremesa, ¿cómo quieres tenerlos?",
+          "ayuda": "Cambia el ancho de la mesa, dónde va la torre y cuántos enchufes hacen falta.",
+          "tipo": "una",
+          "opciones": [
+            {
+              "id": "los_dos",
+              "texto": "Los dos siempre montados y conectados",
+              "pesos": {
+                "gamer_sobrio": 2,
+                "industrial": 1
+              }
+            },
+            {
+              "id": "sobremesa",
+              "texto": "El sobremesa fijo y el portátil guardado",
+              "pesos": {
+                "gamer_sobrio": 1,
+                "minimal_oscuro": 1
+              }
+            },
+            {
+              "id": "portatil",
+              "texto": "El portátil como principal, conectado al monitor",
+              "pesos": {
+                "minimal_oscuro": 1,
+                "japandi": 1,
+                "nordico": 1
+              }
+            },
+            {
+              "id": "fuera",
+              "texto": "El sobremesa no está en mi habitación, o puede salir",
+              "pesos": {
+                "japandi": 2,
+                "nordico": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "num_monitores",
+          "texto": "¿Cuántos monitores quieres en la mesa, sin contar el portátil?",
+          "ayuda": "Los que quieras tener al final, aunque hoy tengas otros. Pon 0 si ninguno.",
+          "tipo": "numero",
+          "opciones": []
+        },
+        {
+          "id": "altura_personal",
+          "texto": "¿Cuánto mides, en centímetros?",
+          "ayuda": "Sirve para el largo de la cama, la altura de la mesa y la de la pantalla.",
+          "tipo": "numero",
+          "opciones": []
+        },
+        {
+          "id": "compania",
+          "texto": "¿Quién más usa la habitación?",
+          "ayuda": "Cambia el tamaño de la cama, los asientos y el paso a cada lado.",
+          "tipo": "una",
+          "opciones": [
+            {
+              "id": "solo",
+              "texto": "Solo yo",
+              "pesos": {}
+            },
+            {
+              "id": "visitas",
+              "texto": "A veces vienen amigos y se quedan un rato",
+              "pesos": {
+                "mid_century": 1,
+                "mediterraneo": 1
+              }
+            },
+            {
+              "id": "duermen",
+              "texto": "A veces se queda alguien a dormir",
+              "pesos": {}
+            },
+            {
+              "id": "compartida",
+              "texto": "La comparto con otra persona",
+              "pesos": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoy",
+      "titulo": "Lo que tienes ahora",
+      "preguntas": [
+        {
+          "id": "molestias",
+          "texto": "¿Qué es lo que más te molesta hoy?",
+          "ayuda": "Elige un máximo de 3. Será lo primero que arregle.",
+          "tipo": "varias",
+          "max": 3,
+          "opciones": [
+            {
+              "id": "espacio",
+              "texto": "Falta sitio para moverme",
+              "pesos": {}
+            },
+            {
+              "id": "desorden",
+              "texto": "Siempre parece desordenada",
+              "pesos": {}
+            },
+            {
+              "id": "luz_mala",
+              "texto": "La luz es mala o incómoda",
+              "pesos": {}
+            },
+            {
+              "id": "mesa",
+              "texto": "La mesa se me queda pequeña o es incómoda",
+              "pesos": {}
+            },
+            {
+              "id": "cables",
+              "texto": "Cables por todas partes",
+              "pesos": {}
+            },
+            {
+              "id": "fria",
+              "texto": "Se ve fría o sin personalidad",
+              "pesos": {}
+            },
+            {
+              "id": "infantil",
+              "texto": "Se ha quedado infantil o anticuada",
+              "pesos": {}
+            },
+            {
+              "id": "ruido",
+              "texto": "Entra ruido o hay eco",
+              "pesos": {}
+            },
+            {
+              "id": "temperatura",
+              "texto": "Hace demasiado frío o calor",
+              "pesos": {}
+            }
+          ]
+        },
+        {
+          "id": "se_queda",
+          "texto": "¿Qué muebles se quedan sí o sí?",
+          "ayuda": "Marca lo que no puedes o no quieres cambiar, aunque no te guste.",
+          "tipo": "varias",
+          "opciones": [
+            {
+              "id": "cama",
+              "texto": "La cama",
+              "pesos": {}
+            },
+            {
+              "id": "armario",
+              "texto": "El armario",
+              "pesos": {}
+            },
+            {
+              "id": "escritorio",
+              "texto": "El escritorio",
+              "pesos": {}
+            },
+            {
+              "id": "silla",
+              "texto": "La silla",
+              "pesos": {}
+            },
+            {
+              "id": "estanterias",
+              "texto": "Las estanterías o la cómoda",
+              "pesos": {}
+            },
+            {
+              "id": "cortinas",
+              "texto": "Las cortinas o el estor",
+              "pesos": {}
+            },
+            {
+              "id": "nada",
+              "texto": "Nada: se puede cambiar todo",
+              "pesos": {}
+            }
+          ]
+        },
+        {
+          "id": "un_cambio",
+          "texto": "Si solo pudieras cambiar una cosa, ¿cuál sería y por qué?",
+          "ayuda": "Con una o dos frases me vale.",
+          "tipo": "texto",
+          "opciones": []
+        }
+      ]
+    },
+    {
+      "id": "limites",
+      "titulo": "Límites y dinero",
+      "preguntas": [
+        {
+          "id": "quien_decide",
+          "texto": "¿Quién tiene la última palabra sobre los cambios?",
+          "ayuda": "Si hay que convencer a alguien, te preparo una versión que se pueda deshacer.",
+          "tipo": "una",
+          "opciones": [
+            {
+              "id": "yo",
+              "texto": "Yo, sin pedir permiso",
+              "pesos": {}
+            },
+            {
+              "id": "familia",
+              "texto": "Mi familia: hay que hablarlo",
+              "pesos": {}
+            },
+            {
+              "id": "casero",
+              "texto": "Es de alquiler: decide el dueño",
+              "pesos": {}
+            },
+            {
+              "id": "no_se",
+              "texto": "No lo tengo claro",
+              "pesos": {}
+            }
+          ]
+        },
+        {
+          "id": "permitido",
+          "texto": "¿Qué se puede hacer seguro?",
+          "ayuda": "Marca solo lo que ya sepas que está permitido.",
+          "tipo": "varias",
+          "opciones": [
+            {
+              "id": "taladrar",
+              "texto": "Taladrar las paredes",
+              "pesos": {}
+            },
+            {
+              "id": "pintar",
+              "texto": "Pintar las paredes",
+              "pesos": {}
+            },
+            {
+              "id": "lampara",
+              "texto": "Cambiar la lámpara del techo",
+              "pesos": {}
+            },
+            {
+              "id": "muebles",
+              "texto": "Sacar o cambiar muebles grandes",
+              "pesos": {}
+            },
+            {
+              "id": "suelo",
+              "texto": "Poner otro suelo encima del actual",
+              "pesos": {}
+            },
+            {
+              "id": "nada",
+              "texto": "Nada de eso, o no lo sé todavía",
+              "pesos": {}
+            }
+          ]
+        },
+        {
+          "id": "presupuesto",
+          "texto": "¿Cuánto te puedes gastar en total?",
+          "ayuda": "Puede ir por fases. Di una cifra real, no la ideal.",
+          "tipo": "una",
+          "opciones": [
+            {
+              "id": "0_100",
+              "texto": "Menos de 100 €: mover, ordenar y poco más",
+              "pesos": {}
+            },
+            {
+              "id": "100_300",
+              "texto": "De 100 a 300 €",
+              "pesos": {}
+            },
+            {
+              "id": "300_700",
+              "texto": "De 300 a 700 €",
+              "pesos": {}
+            },
+            {
+              "id": "700_1500",
+              "texto": "De 700 a 1.500 €",
+              "pesos": {}
+            },
+            {
+              "id": "1500_mas",
+              "texto": "Más de 1.500 €",
+              "pesos": {}
+            }
+          ]
+        },
+        {
+          "id": "invertir",
+          "texto": "Si el dinero solo llega para una cosa buena, ¿en qué lo pones?",
+          "tipo": "una",
+          "opciones": [
+            {
+              "id": "descanso",
+              "texto": "Dormir mejor: colchón, almohada, oscuridad",
+              "pesos": {
+                "japandi": 1,
+                "nordico": 1
+              }
+            },
+            {
+              "id": "trabajo",
+              "texto": "La silla y la mesa",
+              "pesos": {
+                "minimal_oscuro": 1,
+                "industrial": 1
+              }
+            },
+            {
+              "id": "luz",
+              "texto": "Las luces",
+              "pesos": {
+                "mid_century": 1,
+                "gamer_sobrio": 1
+              }
+            },
+            {
+              "id": "orden",
+              "texto": "Sitio para guardar",
+              "pesos": {
+                "nordico": 1,
+                "japandi": 1
+              }
+            },
+            {
+              "id": "aspecto",
+              "texto": "Que impresione al entrar",
+              "pesos": {
+                "mid_century": 1,
+                "biblioteca": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orden",
+      "titulo": "Orden y almacenaje",
+      "preguntas": [
+        {
+          "id": "guardar",
+          "texto": "¿Qué necesita sitio y hoy no lo tiene?",
+          "tipo": "varias",
+          "opciones": [
+            {
+              "id": "ropa",
+              "texto": "Ropa y zapatos",
+              "pesos": {}
+            },
+            {
+              "id": "ropa_media",
+              "texto": "La ropa a medio usar, la de la silla",
+              "pesos": {}
+            },
+            {
+              "id": "libros",
+              "texto": "Libros y apuntes",
+              "pesos": {
+                "biblioteca": 2
+              }
+            },
+            {
+              "id": "tecnologia",
+              "texto": "Cables, mandos y aparatos",
+              "pesos": {
+                "gamer_sobrio": 1,
+                "industrial": 1
+              }
+            },
+            {
+              "id": "deporte",
+              "texto": "Material de deporte",
+              "pesos": {}
+            },
+            {
+              "id": "maletas",
+              "texto": "Maletas y mochilas",
+              "pesos": {}
+            },
+            {
+              "id": "coleccion",
+              "texto": "Colecciones o cosas para enseñar",
+              "pesos": {
+                "biblioteca": 1,
+                "mid_century": 1
+              }
+            },
+            {
+              "id": "nada",
+              "texto": "Tengo sitio de sobra",
+              "pesos": {
+                "japandi": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "a_la_vista",
+          "texto": "¿Prefieres ver tus cosas o que desaparezcan?",
+          "ayuda": "Tenerlo a la vista es práctico, pero hay que mantenerlo ordenado.",
+          "tipo": "escala",
+          "min_etiqueta": "Todo escondido",
+          "max_etiqueta": "Todo a la vista",
+          "opciones": []
+        }
+      ]
+    },
+    {
+      "id": "luz_sueno",
+      "titulo": "Luz y sueño",
+      "preguntas": [
+        {
+          "id": "sol",
+          "texto": "¿Cuándo entra el sol directo por la ventana?",
+          "ayuda": "La orientación cambia cómo se ve cada color y dónde habrá reflejos.",
+          "tipo": "una",
+          "opciones": [
+            {
+              "id": "manana",
+              "texto": "Por la mañana",
+              "pesos": {}
+            },
+            {
+              "id": "mediodia",
+              "texto": "En las horas centrales del día",
+              "pesos": {}
+            },
+            {
+              "id": "tarde",
+              "texto": "Por la tarde",
+              "pesos": {}
+            },
+            {
+              "id": "nunca",
+              "texto": "Casi nunca, o da a un patio",
+              "pesos": {}
+            },
+            {
+              "id": "no_se",
+              "texto": "No me he fijado",
+              "pesos": {}
+            }
+          ]
+        },
+        {
+          "id": "dormir_molesta",
+          "texto": "¿Qué te estropea el sueño?",
+          "tipo": "varias",
+          "max": 3,
+          "opciones": [
+            {
+              "id": "luz_calle",
+              "texto": "Luz de la calle o del amanecer",
+              "pesos": {}
+            },
+            {
+              "id": "leds",
+              "texto": "Lucecitas de los aparatos",
+              "pesos": {
+                "gamer_sobrio": -1
+              }
+            },
+            {
+              "id": "ruido",
+              "texto": "Ruido de la calle o de casa",
+              "pesos": {}
+            },
+            {
+              "id": "calor",
+              "texto": "Calor",
+              "pesos": {}
+            },
+            {
+              "id": "frio",
+              "texto": "Frío",
+              "pesos": {}
+            },
+            {
+              "id": "pantallas",
+              "texto": "Me quedo con el móvil o el ordenador hasta tarde",
+              "pesos": {}
+            },
+            {
+              "id": "nada",
+              "texto": "Nada, duermo bien",
+              "pesos": {}
+            }
+          ]
+        },
+        {
+          "id": "luz_noche",
+          "texto": "Son las once de la noche y sigues despierto. ¿Qué luz quieres?",
+          "tipo": "una",
+          "opciones": [
+            {
+              "id": "calida",
+              "texto": "Una lámpara pequeña y cálida en un rincón",
+              "pesos": {
+                "japandi": 2,
+                "biblioteca": 2,
+                "mid_century": 1,
+                "mediterraneo": 1,
+                "gamer_sobrio": -1
+              }
+            },
+            {
+              "id": "indirecta",
+              "texto": "Luz escondida detrás de la mesa o la cama, de un solo tono",
+              "pesos": {
+                "minimal_oscuro": 3,
+                "gamer_sobrio": 2,
+                "japandi": 1
+              }
+            },
+            {
+              "id": "color",
+              "texto": "Luz de color que pueda cambiar",
+              "pesos": {
+                "gamer_sobrio": 3,
+                "biblioteca": -2,
+                "mediterraneo": -2,
+                "japandi": -2,
+                "nordico": -1,
+                "mid_century": -1
+              }
+            },
+            {
+              "id": "foco",
+              "texto": "Un foco potente en la mesa y el resto a oscuras",
+              "pesos": {
+                "industrial": 2,
+                "minimal_oscuro": 2,
+                "biblioteca": 1
+              }
+            },
+            {
+              "id": "clara",
+              "texto": "Toda la habitación bien iluminada",
+              "pesos": {
+                "nordico": 2,
+                "mediterraneo": 2,
+                "minimal_oscuro": -2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "titulo": "Color y materiales",
+      "preguntas": [
+        {
+          "id": "paleta",
+          "texto": "¿Con qué grupo de colores te despertarías a gusto cada día?",
+          "ayuda": "Imagínalo en las paredes, la ropa de cama y los muebles, no en una pantalla.",
+          "tipo": "una",
+          "opciones": [
+            {
+              "id": "arena",
+              "texto": "Arena, lino y madera clara",
+              "pesos": {
+                "japandi": 3,
+                "nordico": 1,
+                "mediterraneo": 1,
+                "minimal_oscuro": -2
+              },
+              "paleta": [
+                "#E9E1D3",
+                "#CDBDA3",
+                "#A98F6D",
+                "#5B5348"
+              ]
+            },
+            {
+              "id": "blanco",
+              "texto": "Blanco, gris suave y azul apagado",
+              "pesos": {
+                "nordico": 3,
+                "mediterraneo": 1,
+                "industrial": -1
+              },
+              "paleta": [
+                "#F5F5F2",
+                "#D5D9DB",
+                "#8FA3B0",
+                "#D8BE97"
+              ]
+            },
+            {
+              "id": "negro",
+              "texto": "Negro, carbón y un toque de luz",
+              "pesos": {
+                "minimal_oscuro": 3,
+                "gamer_sobrio": 2,
+                "industrial": 1,
+                "mediterraneo": -2,
+                "nordico": -2
+              },
+              "paleta": [
+                "#121214",
+                "#2A2B2F",
+                "#55575D",
+                "#C9A36A"
+              ]
+            },
+            {
+              "id": "ladrillo",
+              "texto": "Gris cemento, óxido y cuero",
+              "pesos": {
+                "industrial": 3,
+                "biblioteca": 1,
+                "japandi": -1
+              },
+              "paleta": [
+                "#8C8A86",
+                "#4A4744",
+                "#9C5A3C",
+                "#6B4630"
+              ]
+            },
+            {
+              "id": "retro",
+              "texto": "Mostaza, verde oliva y nogal",
+              "pesos": {
+                "mid_century": 3,
+                "biblioteca": 1,
+                "minimal_oscuro": -1
+              },
+              "paleta": [
+                "#D09A2C",
+                "#6E7440",
+                "#7A4B2A",
+                "#EFE4CF"
+              ]
+            },
+            {
+              "id": "sur",
+              "texto": "Blanco cal, terracota y azul",
+              "pesos": {
+                "mediterraneo": 3,
+                "mid_century": 1,
+                "minimal_oscuro": -2,
+                "gamer_sobrio": -1
+              },
+              "paleta": [
+                "#FAF6EE",
+                "#C8714B",
+                "#3F6F8F",
+                "#D9C4A0"
+              ]
+            },
+            {
+              "id": "bosque",
+              "texto": "Verde oscuro, madera y latón",
+              "pesos": {
+                "biblioteca": 3,
+                "mid_century": 1,
+                "minimal_oscuro": 1,
+                "nordico": -1
+              },
+              "paleta": [
+                "#22382F",
+                "#4B3324",
+                "#B08D4F",
+                "#E6DCC8"
+              ]
+            },
+            {
+              "id": "grafito",
+              "texto": "Grafito, azul noche y un acento vivo",
+              "pesos": {
+                "gamer_sobrio": 3,
+                "minimal_oscuro": 1,
+                "industrial": 1,
+                "mediterraneo": -1,
+                "japandi": -1
+              },
+              "paleta": [
+                "#1E2229",
+                "#2F3E56",
+                "#7C879A",
+                "#4FA3C7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paredes_oscuras",
+          "texto": "¿Cuánto te atreves con una pared oscura?",
+          "ayuda": "Un tono oscuro recoge mucho el espacio, pero pide más lámparas.",
+          "tipo": "escala",
+          "min_etiqueta": "Todo claro",
+          "max_etiqueta": "Una habitación muy oscura",
+          "opciones": []
+        },
+        {
+          "id": "madera",
+          "texto": "¿Qué madera te llevarías a casa?",
+          "tipo": "una",
+          "opciones": [
+            {
+              "id": "clara",
+              "texto": "Clara y mate, tipo abedul o fresno",
+              "pesos": {
+                "nordico": 3,
+                "japandi": 2,
+                "minimal_oscuro": -1
+              },
+              "paleta": [
+                "#E3CDA8",
+                "#D6BB90"
+              ]
+            },
+            {
+              "id": "miel",
+              "texto": "Tono miel, con la veta visible",
+              "pesos": {
+                "mediterraneo": 2,
+                "mid_century": 1,
+                "japandi": 1
+              },
+              "paleta": [
+                "#C08F55",
+                "#A9763F"
+              ]
+            },
+            {
+              "id": "nogal",
+              "texto": "Oscura y cálida, tipo nogal",
+              "pesos": {
+                "mid_century": 3,
+                "biblioteca": 2,
+                "minimal_oscuro": 1
+              },
+              "paleta": [
+                "#6F4A31",
+                "#54361F"
+              ]
+            },
+            {
+              "id": "envejecida",
+              "texto": "Con marcas y aspecto usado",
+              "pesos": {
+                "industrial": 3,
+                "mediterraneo": 1,
+                "biblioteca": 1
+              },
+              "paleta": [
+                "#8A6A4A",
+                "#5F4937"
+              ]
+            },
+            {
+              "id": "ninguna",
+              "texto": "Prefiero superficies lisas, sin madera",
+              "pesos": {
+                "minimal_oscuro": 2,
+                "gamer_sobrio": 2,
+                "japandi": -2,
+                "mid_century": -2,
+                "mediterraneo": -1
+              },
+              "paleta": [
+                "#1D1D1F",
+                "#E8E8E8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "materiales",
+          "texto": "¿Qué te apetece tocar?",
+          "ayuda": "Elige un máximo de 3.",
+          "tipo": "varias",
+          "max": 3,
+          "opciones": [
+            {
+              "id": "lino",
+              "texto": "Lino y algodón arrugados",
+              "pesos": {
+                "japandi": 2,
+                "mediterraneo": 2
+              }
+            },
+            {
+              "id": "lana",
+              "texto": "Lana gruesa y mantas",
+              "pesos": {
+                "nordico": 3,
+                "japandi": 1
+              }
+            },
+            {
+              "id": "metal",
+              "texto": "Metal negro",
+              "pesos": {
+                "industrial": 3,
+                "minimal_oscuro": 1,
+                "gamer_sobrio": 1
+              }
+            },
+            {
+              "id": "cuero",
+              "texto": "Cuero o algo parecido",
+              "pesos": {
+                "industrial": 1,
+                "biblioteca": 2,
+                "mid_century": 1
+              }
+            },
+            {
+              "id": "ceramica",
+              "texto": "Cerámica y fibras trenzadas",
+              "pesos": {
+                "mediterraneo": 3,
+                "japandi": 1
+              }
+            },
+            {
+              "id": "terciopelo",
+              "texto": "Terciopelo o pana",
+              "pesos": {
+                "mid_century": 2,
+                "biblioteca": 2
+              }
+            },
+            {
+              "id": "liso",
+              "texto": "Superficies lisas y mates",
+              "pesos": {
+                "minimal_oscuro": 3,
+                "gamer_sobrio": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escenas",
+      "titulo": "Elige una escena",
+      "preguntas": [
+        {
+          "id": "sitio",
+          "texto": "Tienes una tarde libre. ¿En qué sitio te quedas?",
+          "ayuda": "No pienses en tu habitación: elige dónde estarías mejor.",
+          "tipo": "una",
+          "opciones": [
+            {
+              "id": "te",
+              "texto": "Una sala casi vacía, con un cojín en el suelo y una rama en un jarrón",
+              "pesos": {
+                "japandi": 3,
+                "biblioteca": -1,
+                "gamer_sobrio": -1
+              }
+            },
+            {
+              "id": "cabana",
+              "texto": "Una cabaña clara, con nieve fuera y una manta",
+              "pesos": {
+                "nordico": 3,
+                "minimal_oscuro": -1
+              }
+            },
+            {
+              "id": "taller",
+              "texto": "Un taller antiguo con techos altos y tubos a la vista",
+              "pesos": {
+                "industrial": 3,
+                "mediterraneo": -1
+              }
+            },
+            {
+              "id": "galeria",
+              "texto": "Una sala oscura con una sola pieza iluminada",
+              "pesos": {
+                "minimal_oscuro": 3,
+                "nordico": -1
+              }
+            },
+            {
+              "id": "estudio",
+              "texto": "Un estudio de sonido con pantallas y paneles en la pared",
+              "pesos": {
+                "gamer_sobrio": 3,
+                "mediterraneo": -1
+              }
+            },
+            {
+              "id": "salon60",
+              "texto": "Un salón de película de los 60, con butaca y tocadiscos",
+              "pesos": {
+                "mid_century": 3
+              }
+            },
+            {
+              "id": "patio",
+              "texto": "Un patio encalado con sombra y macetas",
+              "pesos": {
+                "mediterraneo": 3,
+                "minimal_oscuro": -1
+              }
+            },
+            {
+              "id": "libreria",
+              "texto": "Una librería vieja con escalera y sillón",
+              "pesos": {
+                "biblioteca": 3,
+                "minimal_oscuro": -1
+              }
+            }
+          ]
+        },
+        {
+          "id": "pared_mesa",
+          "texto": "¿Qué pones en la pared, encima del escritorio?",
+          "tipo": "una",
+          "opciones": [
+            {
+              "id": "vacia",
+              "texto": "Nada: pared limpia",
+              "pesos": {
+                "japandi": 2,
+                "minimal_oscuro": 2,
+                "biblioteca": -2
+              }
+            },
+            {
+              "id": "balda",
+              "texto": "Una balda clara con cuatro cosas y una planta",
+              "pesos": {
+                "nordico": 3,
+                "mediterraneo": 1
+              }
+            },
+            {
+              "id": "panel",
+              "texto": "Un panel para colgar cascos, mandos y herramientas",
+              "pesos": {
+                "gamer_sobrio": 3,
+                "industrial": 1,
+                "japandi": -1
+              }
+            },
+            {
+              "id": "rejilla",
+              "texto": "Una estructura de metal con baldas gruesas",
+              "pesos": {
+                "industrial": 3,
+                "minimal_oscuro": -1
+              }
+            },
+            {
+              "id": "cartel",
+              "texto": "Un cartel grande con color",
+              "pesos": {
+                "mid_century": 3,
+                "gamer_sobrio": 1
+              }
+            },
+            {
+              "id": "libros",
+              "texto": "Libros hasta arriba",
+              "pesos": {
+                "biblioteca": 3,
+                "japandi": -1,
+                "minimal_oscuro": -1
+              }
+            },
+            {
+              "id": "ceramica",
+              "texto": "Un espejo o platos hechos a mano",
+              "pesos": {
+                "mediterraneo": 3,
+                "gamer_sobrio": -1
+              }
+            }
+          ]
+        },
+        {
+          "id": "detalle",
+          "texto": "Te regalan un objeto para la habitación. ¿Cuál te quedas?",
+          "tipo": "una",
+          "opciones": [
+            {
+              "id": "farol",
+              "texto": "Una lámpara de papel",
+              "pesos": {
+                "japandi": 3,
+                "nordico": 1
+              }
+            },
+            {
+              "id": "bombilla",
+              "texto": "Una lámpara de metal con el brazo articulado",
+              "pesos": {
+                "industrial": 3,
+                "biblioteca": 1
+              }
+            },
+            {
+              "id": "barra",
+              "texto": "Una barra de luz muy fina para la mesa",
+              "pesos": {
+                "minimal_oscuro": 3,
+                "gamer_sobrio": 2
+              }
+            },
+            {
+              "id": "butaca",
+              "texto": "Una butaca de madera curvada",
+              "pesos": {
+                "mid_century": 3,
+                "nordico": 1
+              }
+            },
+            {
+              "id": "olivo",
+              "texto": "Un árbol pequeño en una maceta de barro",
+              "pesos": {
+                "mediterraneo": 3,
+                "japandi": 1
+              }
+            },
+            {
+              "id": "globo",
+              "texto": "Un globo terráqueo antiguo",
+              "pesos": {
+                "biblioteca": 3,
+                "mid_century": 1
+              }
+            },
+            {
+              "id": "figura",
+              "texto": "Una figura de un juego en su vitrina",
+              "pesos": {
+                "gamer_sobrio": 3
+              }
+            },
+            {
+              "id": "manta",
+              "texto": "Una manta de lana tejida a mano",
+              "pesos": {
+                "nordico": 3,
+                "mediterraneo": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tuyo",
+      "titulo": "Lo tuyo y tus líneas rojas",
+      "preguntas": [
+        {
+          "id": "objetos",
+          "texto": "¿Qué cosas tuyas quieres que se vean?",
+          "ayuda": "Elige un máximo de 3.",
+          "tipo": "varias",
+          "max": 3,
+          "opciones": [
+            {
+              "id": "viajes",
+              "texto": "Fotos y recuerdos de viajes",
+              "pesos": {
+                "mediterraneo": 1,
+                "mid_century": 1,
+                "biblioteca": 1
+              }
+            },
+            {
+              "id": "gente",
+              "texto": "Fotos de amigos y familia",
+              "pesos": {
+                "nordico": 1,
+                "mediterraneo": 1
+              }
+            },
+            {
+              "id": "juegos",
+              "texto": "Cosas de juegos o consolas",
+              "pesos": {
+                "gamer_sobrio": 2
+              }
+            },
+            {
+              "id": "libros",
+              "texto": "Libros o cómics",
+              "pesos": {
+                "biblioteca": 2
+              }
+            },
+            {
+              "id": "musica",
+              "texto": "Música: instrumentos, discos o altavoces",
+              "pesos": {
+                "mid_century": 1,
+                "industrial": 1
+              }
+            },
+            {
+              "id": "deporte",
+              "texto": "Deporte: camisetas, trofeos o material",
+              "pesos": {}
+            },
+            {
+              "id": "plantas",
+              "texto": "Plantas, si alguien las riega",
+              "pesos": {
+                "mediterraneo": 1,
+                "japandi": 1,
+                "nordico": 1
+              }
+            },
+            {
+              "id": "propio",
+              "texto": "Algo hecho por mí",
+              "pesos": {}
+            },
+            {
+              "id": "nada",
+              "texto": "Nada: prefiero que no se vea nada personal",
+              "pesos": {
+                "minimal_oscuro": 2,
+                "japandi": 1,
+                "biblioteca": -2
+              }
+            }
+          ]
+        },
+        {
+          "id": "no_soporto",
+          "texto": "¿Qué no quieres ver ni en pintura?",
+          "ayuda": "Elige todo lo que te eche para atrás.",
+          "tipo": "varias",
+          "opciones": [
+            {
+              "id": "luces_color",
+              "texto": "Tiras de luces de colores",
+              "pesos": {
+                "gamer_sobrio": -2
+              }
+            },
+            {
+              "id": "negro",
+              "texto": "Mucho negro",
+              "pesos": {
+                "minimal_oscuro": -2,
+                "gamer_sobrio": -1
+              }
+            },
+            {
+              "id": "blanco",
+              "texto": "Todo blanco",
+              "pesos": {
+                "nordico": -2,
+                "mediterraneo": -1
+              }
+            },
+            {
+              "id": "trastos",
+              "texto": "Muchos objetos a la vista",
+              "pesos": {
+                "biblioteca": -2,
+                "mid_century": -1
+              }
+            },
+            {
+              "id": "vacio",
+              "texto": "Una habitación medio vacía",
+              "pesos": {
+                "japandi": -2,
+                "minimal_oscuro": -1
+              }
+            },
+            {
+              "id": "metal",
+              "texto": "Aspecto de fábrica",
+              "pesos": {
+                "industrial": -2
+              }
+            },
+            {
+              "id": "antiguo",
+              "texto": "Muebles que parezcan antiguos",
+              "pesos": {
+                "mid_century": -2,
+                "biblioteca": -1
+              }
+            },
+            {
+              "id": "rustico",
+              "texto": "Barro, mimbre y aire de casa de verano",
+              "pesos": {
+                "mediterraneo": -2
+              }
+            },
+            {
+              "id": "polvo",
+              "texto": "Cosas difíciles de limpiar",
+              "pesos": {}
+            }
+          ]
+        },
+        {
+          "id": "algo_mas",
+          "texto": "¿Hay algo más que deba saber?",
+          "ayuda": "Alergias, mascotas, un mueble con historia, una idea que tengas en la cabeza... No pongas datos privados.",
+          "tipo": "texto",
+          "opciones": []
+        }
+      ]
+    }
+  ]
+}

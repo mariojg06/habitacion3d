@@ -1,0 +1,1888 @@
+{
+ "estilos": [
+  {
+   "id": "japandi",
+   "nombre": "Japandi",
+   "frase": "Calma de pocas cosas bien elegidas",
+   "descripcion": "Cruce entre la sobriedad japonesa y la calidez nórdica: muebles bajos, madera clara, tonos arena y mucho espacio libre.",
+   "paleta": {
+    "pared": "#E9E2D5",
+    "acento": "#8A8F74",
+    "suelo": "#B89B76",
+    "madera": "#C8A77E",
+    "textil": "#D9CBB4",
+    "textil2": "#5F6357",
+    "metal": "#2E2C29"
+   },
+   "luzK": 2700,
+   "piezas": [
+    "cama",
+    "mesita",
+    "escritorio",
+    "silla",
+    "estanteria",
+    "alfombra",
+    "lampara_techo",
+    "flexo",
+    "planta",
+    "panel_lamas",
+    "cortina",
+    "cesto"
+   ],
+   "claves": [
+    "Cama baja o sin patas altas para que el techo parezca más alto",
+    "Repite una sola madera clara en escritorio, mesita y balda",
+    "Lino y algodón en tonos arena; el contraste lo pone un detalle negro fino",
+    "Deja al menos una pared casi vacía",
+    "Luz difusa con pantalla de papel o bambú"
+   ],
+   "evitar": [
+    "Llenar las baldas de figuritas",
+    "Mezclar tres o cuatro tonos de madera",
+    "Blanco frío en las bombillas"
+   ],
+   "referencias": [
+    {
+     "titulo": "Dormitorios de inspiración japandi (Hola)",
+     "url": "https://www.hola.com/decoracion/20260612906873/dormitorio-de-estilo-japandi/"
+    }
+   ]
+  },
+  {
+   "id": "nordico",
+   "nombre": "Nórdico",
+   "frase": "Luz, madera clara y textiles que abrigan",
+   "descripcion": "Base blanca o gris suave, pino o roble claro, muebles ligeros y capas de textil. Es el que más agranda una habitación pequeña.",
+   "paleta": {
+    "pared": "#F4F2EE",
+    "acento": "#7A93A8",
+    "suelo": "#CDB391",
+    "madera": "#D8BC93",
+    "textil": "#E6E2DA",
+    "textil2": "#9AA5A0",
+    "metal": "#B9BCBE"
+   },
+   "luzK": 2700,
+   "piezas": [
+    "cama",
+    "mesita",
+    "escritorio",
+    "silla",
+    "armario",
+    "estanteria",
+    "alfombra",
+    "lampara_pie",
+    "flexo",
+    "planta",
+    "cuadro",
+    "cortina",
+    "puff"
+   ],
+   "claves": [
+    "Paredes claras para rebotar la luz",
+    "Muebles con patas, que dejan ver suelo",
+    "Manta y dos cojines con textura en lugar de más adornos",
+    "Cortina ligera colgada lo más arriba posible"
+   ],
+   "evitar": [
+    "Todo blanco liso sin ninguna textura",
+    "Cortinas pesadas que tapen la ventana"
+   ],
+   "referencias": [
+    {
+     "titulo": "Estilo nórdico: calidez y funcionalidad (Urbania)",
+     "url": "https://urbania.pe/blog/estilo-nordico-calidez-y-funcionalidad/"
+    }
+   ]
+  },
+  {
+   "id": "industrial",
+   "nombre": "Industrial",
+   "frase": "Metal negro, madera tosca y filamento",
+   "descripcion": "Estética de taller o loft: estructuras de metal, madera con veta, cuero y grises de hormigón, suavizado con textiles.",
+   "paleta": {
+    "pared": "#C9C6C1",
+    "acento": "#9A4F32",
+    "suelo": "#6E5B48",
+    "madera": "#8A6440",
+    "textil": "#4A4A4C",
+    "textil2": "#A8957A",
+    "metal": "#232325"
+   },
+   "luzK": 2700,
+   "piezas": [
+    "cama",
+    "escritorio",
+    "silla",
+    "estanteria",
+    "balda",
+    "lampara_pie",
+    "flexo",
+    "lampara_techo",
+    "tablero_perforado",
+    "cuadro",
+    "alfombra"
+   ],
+   "claves": [
+    "Patas y estructuras en negro mate",
+    "Una pared gris cemento como fondo del escritorio",
+    "Flexo articulado metálico como pieza protagonista",
+    "Algodón o lino para que no resulte frío"
+   ],
+   "evitar": [
+    "Sumar ladrillo, hormigón y metal en las cuatro paredes",
+    "Demasiado color o adornos recargados"
+   ],
+   "referencias": [
+    {
+     "titulo": "Claves del estilo industrial (Diario Libre)",
+     "url": "https://www.diariolibre.com/estilos/buena-vida/cinco-claves-del-estilo-industrial-IE23054792"
+    },
+    {
+     "titulo": "Loft industrial (Leroy Merlin)",
+     "url": "https://www.leroymerlin.es/ideas-y-consejos/estancias/inspiracion-para-toda-casa/claves-para-decorar-un-loft-industrial.html"
+    }
+   ]
+  },
+  {
+   "id": "minimal_oscuro",
+   "nombre": "Minimal oscuro",
+   "frase": "Negro serio, pocas líneas y luz cálida",
+   "descripcion": "Antracita y negro mate con superficies despejadas. La profundidad la dan las texturas y varias luces puntuales, no los objetos.",
+   "paleta": {
+    "pared": "#2B2C2E",
+    "acento": "#C9A46A",
+    "suelo": "#4A3D33",
+    "madera": "#5A4332",
+    "textil": "#1E1F21",
+    "textil2": "#6B6C6F",
+    "metal": "#111214"
+   },
+   "luzK": 2700,
+   "piezas": [
+    "cama",
+    "mesita",
+    "escritorio",
+    "silla",
+    "armario",
+    "tira_led",
+    "flexo",
+    "lampara_pie",
+    "monitor",
+    "alfombra",
+    "cortina",
+    "espejo",
+    "panel_lamas"
+   ],
+   "claves": [
+    "Oscurece solo una pared (cabecero o escritorio) y mira cuánta luz natural queda",
+    "Al menos tres puntos de luz cálida e independientes",
+    "Alterna acabados mate, textil y madera para que no se vea plano",
+    "Cables y objetos sueltos fuera de la vista",
+    "Un espejo frente o junto a la ventana devuelve claridad"
+   ],
+   "evitar": [
+    "Pintar todo oscuro en un cuarto con poca ventana",
+    "Depender de una única lámpara de techo",
+    "Superficies brillantes que reflejan en la pantalla"
+   ],
+   "referencias": [
+    {
+     "titulo": "Claves para decorar con colores oscuros (Hola)",
+     "url": "https://www.hola.com/decoracion/20251125869007/claves-decorar-colores-oscuros-ms/"
+    },
+    {
+     "titulo": "Iluminar el dormitorio, Alberto Aranda (Hola)",
+     "url": "https://www.hola.com/decoracion/20260416895792/alberto-aranda-interiorista-iluminacion-dormitorio/"
+    }
+   ]
+  },
+  {
+   "id": "gamer_sobrio",
+   "nombre": "Gamer sobrio",
+   "frase": "Setup potente sin parecer una discoteca",
+   "descripcion": "Puesto de ordenador como centro, negro y gris, LED indirecto de un solo color y cero cables a la vista.",
+   "paleta": {
+    "pared": "#3A3D42",
+    "acento": "#5B7CFA",
+    "suelo": "#55483C",
+    "madera": "#3B3029",
+    "textil": "#222428",
+    "textil2": "#555A62",
+    "metal": "#17181B"
+   },
+   "luzK": 3000,
+   "piezas": [
+    "escritorio",
+    "silla",
+    "monitor",
+    "portatil",
+    "tira_led",
+    "flexo",
+    "tablero_perforado",
+    "balda",
+    "cama",
+    "alfombra",
+    "panel_lamas"
+   ],
+   "claves": [
+    "Un solo color de luz a la vez, mejor blanco cálido por la noche",
+    "Tira LED oculta detrás del escritorio, nunca a la vista directa",
+    "Regleta atornillada o pegada bajo el tablero",
+    "Colgar auriculares y mando en tablero perforado",
+    "Alfombrilla grande oscura que unifique teclado y ratón"
+   ],
+   "evitar": [
+    "RGB arcoíris permanente",
+    "Focos que se reflejen en la pantalla",
+    "Vitrinas de merchandising llenas"
+   ],
+   "referencias": [
+    {
+     "titulo": "Cómo montar una habitación gamer (PcComponentes)",
+     "url": "https://www.pccomponentes.com/como-montar-una-habitacion-gamer"
+    },
+    {
+     "titulo": "Setups con iluminación (Xataka)",
+     "url": "https://www.xataka.com/ordenadores/que-tener-tu-setup-habitacion-normal-cuando-puedes-crear-estas-maravillas"
+    }
+   ]
+  },
+  {
+   "id": "mid_century",
+   "nombre": "Mid-century",
+   "frase": "Nogal, patas cónicas y un toque mostaza",
+   "descripcion": "Inspirado en los años 50 y 60: madera oscura y cálida, formas sencillas sobre patas inclinadas y acentos ocre u oliva.",
+   "paleta": {
+    "pared": "#EFE6D6",
+    "acento": "#C9921E",
+    "suelo": "#8B6343",
+    "madera": "#6A4B3B",
+    "textil": "#7A7F4F",
+    "textil2": "#B5603A",
+    "metal": "#B08D57"
+   },
+   "luzK": 2700,
+   "piezas": [
+    "cama",
+    "mesita",
+    "escritorio",
+    "silla",
+    "comoda",
+    "butaca",
+    "lampara_pie",
+    "lampara_techo",
+    "cuadro",
+    "alfombra",
+    "planta"
+   ],
+   "claves": [
+    "Muebles sobre patas, mejor cónicas",
+    "Elige mostaza u oliva como dominante, no los dos",
+    "Lámpara de globo o latón como pieza de época",
+    "Busca una cómoda o silla de segunda mano"
+   ],
+   "evitar": [
+    "Comprar el conjunto entero a juego",
+    "Estampados geométricos en pared, cama y alfombra a la vez"
+   ],
+   "referencias": [
+    {
+     "titulo": "Dormitorios retro (Houzz)",
+     "url": "https://www.houzz.es/photos/retro/dormitorios"
+    },
+    {
+     "titulo": "Dormitorio Mid Century (Sodimac)",
+     "url": "https://www.sodimac.cl/static/Homy/html/blog-Homy/favoritos-homy/dormitorio-mid-century.html"
+    }
+   ]
+  },
+  {
+   "id": "mediterraneo",
+   "nombre": "Mediterráneo",
+   "frase": "Cal, lino y barro cocido",
+   "descripcion": "Blancos rotos con textura, lino lavado, fibras naturales y acentos terracota u oliva. Fresco en verano sin ser temático.",
+   "paleta": {
+    "pared": "#F1EADF",
+    "acento": "#BF6B47",
+    "suelo": "#C4956C",
+    "madera": "#A9764A",
+    "textil": "#E4D5BC",
+    "textil2": "#7C8260",
+    "metal": "#3A342E"
+   },
+   "luzK": 2700,
+   "piezas": [
+    "cama",
+    "mesita",
+    "escritorio",
+    "silla",
+    "balda",
+    "alfombra",
+    "cortina",
+    "lampara_techo",
+    "planta",
+    "espejo",
+    "cesto",
+    "banco"
+   ],
+   "claves": [
+    "Lino crema o avena, con arruga natural",
+    "Terracota apagada en una sola pared o en textiles",
+    "Alfombra de yute o fibra",
+    "Menos objetos y más textura"
+   ],
+   "evitar": [
+    "Temática marinera de casa de playa",
+    "Terracota muy saturada",
+    "Blanco hotel planchado y frío"
+   ],
+   "referencias": [
+    {
+     "titulo": "Blanco cal, lino y fibras naturales (Hola)",
+     "url": "https://www.hola.com/decoracion/20260603904657/verano-decoracion-estilo-mediterraneo-ms/"
+    },
+    {
+     "titulo": "Claves del estilo mediterráneo (Hola)",
+     "url": "https://www.hola.com/decoracion/20230623233659/estilo-mediterraneo-claves-decoracion-interiores-am/"
+    }
+   ]
+  },
+  {
+   "id": "biblioteca",
+   "nombre": "Biblioteca (dark academia)",
+   "frase": "Libros, madera oscura y claroscuro",
+   "descripcion": "Ambiente de sala de estudio antigua: verdes o azules profundos, nogal, latón y luz de lectura muy localizada.",
+   "paleta": {
+    "pared": "#24392F",
+    "acento": "#7B2D2D",
+    "suelo": "#5C4330",
+    "madera": "#4A3020",
+    "textil": "#8A6E4B",
+    "textil2": "#2F3A4F",
+    "metal": "#A8874E"
+   },
+   "luzK": 2700,
+   "piezas": [
+    "escritorio",
+    "silla",
+    "estanteria",
+    "balda",
+    "butaca",
+    "flexo",
+    "lampara_pie",
+    "cuadro",
+    "alfombra",
+    "cortina",
+    "cama"
+   ],
+   "claves": [
+    "Estantería alta con libros mezclando vertical y horizontal",
+    "Color profundo en la pared de la estantería",
+    "Flexo o lámpara de latón para leer",
+    "Muebles de segunda mano pintados u oscurecidos",
+    "Alfombra en tono joya"
+   ],
+   "evitar": [
+    "Falsas antigüedades por todas partes",
+    "Oscuridad sin luz de tarea"
+   ],
+   "referencias": [
+    {
+     "titulo": "Dark academia bien hecho (Livingetc)",
+     "url": "https://www.livingetc.com/ideas/dark-academia-decor"
+    },
+    {
+     "titulo": "Guía dark academia (Angi)",
+     "url": "https://www.angi.com/articles/dark-academia-decor.htm"
+    }
+   ]
+  }
+ ],
+ "ideas": [
+  {
+   "id": "bombillas_calidas",
+   "titulo": "Unificar todas las bombillas a 2700 K",
+   "porque": "Mezclar blanco frío y cálido ensucia el ambiente; es el cambio más barato con más efecto.",
+   "categoria": "luz",
+   "tipo": "lampara_techo",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "led_tras_monitor",
+   "titulo": "Tira LED detrás del monitor, mirando a la pared",
+   "porque": "Suaviza el contraste entre pantalla y pared sin que veas los diodos ni se reflejen.",
+   "categoria": "luz",
+   "tipo": "tira_led",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "japandi"
+   ]
+  },
+  {
+   "id": "led_bajo_cama",
+   "titulo": "Luz rasante bajo la cama",
+   "porque": "Sirve de luz nocturna y hace que el mueble parezca flotar.",
+   "categoria": "luz",
+   "tipo": "tira_led",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "japandi"
+   ]
+  },
+  {
+   "id": "flexo_mano_contraria",
+   "titulo": "Flexo al lado contrario de la mano con la que escribes",
+   "porque": "Así la mano no proyecta sombra sobre el papel; y que no apunte a la pantalla.",
+   "categoria": "estudio",
+   "tipo": "flexo",
+   "coste": "gratis",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "tres_escenas",
+   "titulo": "Tres escenas de luz: estudiar, relajar y dormir",
+   "porque": "Con enchufes programables o bombillas regulables cambias el cuarto de modo sin mover nada.",
+   "categoria": "luz",
+   "tipo": null,
+   "coste": "medio",
+   "esfuerzo": 2,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "flexo_pinza_cama",
+   "titulo": "Flexo de pinza como luz de lectura en la cama",
+   "porque": "Libera la mesita y no hay que taladrar.",
+   "categoria": "luz",
+   "tipo": "flexo",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "rincon_luz_indirecta",
+   "titulo": "Lámpara de pie apuntando a un rincón",
+   "porque": "Rebotar la luz en dos paredes agranda visualmente y evita encender el techo.",
+   "categoria": "luz",
+   "tipo": "lampara_pie",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "mesa_de_lado",
+   "titulo": "Escritorio de lado respecto a la ventana",
+   "porque": "De frente deslumbra y de espaldas se refleja en la pantalla.",
+   "categoria": "estudio",
+   "tipo": "escritorio",
+   "coste": "gratis",
+   "esfuerzo": 2,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "portatil_elevado",
+   "titulo": "Subir el portátil y usar teclado aparte",
+   "porque": "La pantalla queda algo por debajo de los ojos y dejas de encorvarte.",
+   "categoria": "estudio",
+   "tipo": "portatil",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "borde_pantalla",
+   "titulo": "Ajustar la altura del monitor a la línea de los ojos",
+   "porque": "El INSST sitúa la pantalla entre la horizontal de la vista y 40 grados por debajo.",
+   "categoria": "estudio",
+   "tipo": "monitor",
+   "coste": "gratis",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "espaldas_fondo",
+   "titulo": "Cuidar lo que se ve a tu espalda en videollamadas",
+   "porque": "Una balda ordenada o un panel de lamas basta como fondo de clases y entrevistas.",
+   "categoria": "estudio",
+   "tipo": "panel_lamas",
+   "coste": "bajo",
+   "esfuerzo": 2,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "pizarra_pared",
+   "titulo": "Pizarra adhesiva o de cristal para diagramas",
+   "porque": "Pensar de pie ayuda y descansa de la silla.",
+   "categoria": "estudio",
+   "tipo": null,
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "industrial",
+    "nordico",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "vista_lejana",
+   "titulo": "Dejar un punto lejano donde descansar la vista",
+   "porque": "Orientar la mesa para poder mirar por la ventana o al fondo del cuarto en las pausas.",
+   "categoria": "estudio",
+   "tipo": null,
+   "coste": "gratis",
+   "esfuerzo": 2,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "silla_primero",
+   "titulo": "Gastar primero en silla y después en decorar",
+   "porque": "Es lo que más horas vas a usar; también puede ser una buena silla de oficina de segunda mano.",
+   "categoria": "estudio",
+   "tipo": "silla",
+   "coste": "medio",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "regleta_bajo_tablero",
+   "titulo": "Regleta y cargadores pegados bajo el tablero",
+   "porque": "Un solo cable baja a la pared y el suelo queda libre.",
+   "categoria": "orden",
+   "tipo": "escritorio",
+   "coste": "bajo",
+   "esfuerzo": 2,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "cables_velcro",
+   "titulo": "Agrupar cables con velcro y etiquetar los cargadores",
+   "porque": "Quita ruido visual en diez minutos.",
+   "categoria": "orden",
+   "tipo": null,
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "tablero_auriculares",
+   "titulo": "Tablero perforado sobre la mesa",
+   "porque": "Auriculares, mando y cables salen de la superficie y se recolocan cuando quieras.",
+   "categoria": "orden",
+   "tipo": "tablero_perforado",
+   "coste": "bajo",
+   "esfuerzo": 2,
+   "alquiler": false,
+   "estilos": [
+    "industrial",
+    "gamer_sobrio",
+    "nordico",
+    "japandi"
+   ]
+  },
+  {
+   "id": "cajas_bajo_cama",
+   "titulo": "Cajas planas bajo la cama para lo de otra temporada",
+   "porque": "Es el volumen muerto más grande del cuarto.",
+   "categoria": "orden",
+   "tipo": "cama",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "silla_ropa",
+   "titulo": "Sustituir la silla de la ropa por un gancho y un cesto",
+   "porque": "Casi todo dormitorio tiene un montón intermedio; darle sitio lo elimina.",
+   "categoria": "orden",
+   "tipo": "cesto",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "bandeja_entrada",
+   "titulo": "Bandeja de vaciabolsillos junto a la puerta",
+   "porque": "Llaves, cartera y tarjeta universitaria dejan de acabar en el escritorio.",
+   "categoria": "orden",
+   "tipo": null,
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "banco_pie_cama",
+   "titulo": "Banco con almacenaje a los pies de la cama",
+   "porque": "Asiento para calzarte y arcón para mantas a la vez.",
+   "categoria": "orden",
+   "tipo": "banco",
+   "coste": "medio",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "nordico",
+    "mediterraneo",
+    "japandi",
+    "mid_century"
+   ]
+  },
+  {
+   "id": "regla_vaciar",
+   "titulo": "Vaciar antes de comprar",
+   "porque": "Saca todo lo que no uses y vuelve a medir: a veces sobra un mueble.",
+   "categoria": "orden",
+   "tipo": null,
+   "coste": "gratis",
+   "esfuerzo": 2,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "cortina_alta",
+   "titulo": "Barra de cortina pegada al techo y más ancha que la ventana",
+   "porque": "La pared parece más alta y la ventana no pierde luz al abrir.",
+   "categoria": "textil",
+   "tipo": "cortina",
+   "coste": "medio",
+   "esfuerzo": 2,
+   "alquiler": false,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "oscurecer",
+   "titulo": "Cortina o estor opaco para dormir",
+   "porque": "Importa si hay farolas o si el sol entra temprano.",
+   "categoria": "descanso",
+   "tipo": "cortina",
+   "coste": "medio",
+   "esfuerzo": 2,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "alfombra_parcial",
+   "titulo": "Alfombra que entre dos tercios bajo la cama",
+   "porque": "Delimita la zona de descanso frente a la de estudio.",
+   "categoria": "textil",
+   "tipo": "alfombra",
+   "coste": "medio",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "cama_invierno",
+   "titulo": "Dos juegos de textil: verano e invierno",
+   "porque": "Cambia el aspecto del cuarto sin comprar muebles.",
+   "categoria": "textil",
+   "tipo": "cama",
+   "coste": "medio",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "una_pared",
+   "titulo": "Pintar o forrar una sola pared",
+   "porque": "Marca la zona de cabecero o estudio sin encoger el cuarto; con vinilo removible si es alquiler.",
+   "categoria": "pared",
+   "tipo": null,
+   "coste": "bajo",
+   "esfuerzo": 2,
+   "alquiler": false,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "cabecero_pintado",
+   "titulo": "Cabecero falso: rectángulo pintado o tela colgada",
+   "porque": "Da presencia a la cama sin ocupar fondo.",
+   "categoria": "pared",
+   "tipo": "cama",
+   "coste": "bajo",
+   "esfuerzo": 2,
+   "alquiler": false,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "balda_cuadros",
+   "titulo": "Balda estrecha para apoyar láminas en vez de colgarlas",
+   "porque": "Cambias la composición sin hacer nuevos agujeros.",
+   "categoria": "pared",
+   "tipo": "balda",
+   "coste": "bajo",
+   "esfuerzo": 2,
+   "alquiler": false,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "cuadro_grande",
+   "titulo": "Una lámina grande en lugar de muchas pequeñas",
+   "porque": "Se ve más serio y ordenado.",
+   "categoria": "pared",
+   "tipo": "cuadro",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "minimal_oscuro",
+    "nordico",
+    "mid_century"
+   ]
+  },
+  {
+   "id": "fotos_propias",
+   "titulo": "Imprimir fotos tuyas de viajes en blanco y negro",
+   "porque": "Personaliza sin pósteres genéricos y con marcos iguales queda coherente.",
+   "categoria": "personal",
+   "tipo": "cuadro",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "lamas_cabecero",
+   "titulo": "Panel de lamas solo detrás de cama o escritorio",
+   "porque": "Aporta textura y algo de amortiguación; hay versiones para fijar con adhesivo.",
+   "categoria": "pared",
+   "tipo": "panel_lamas",
+   "coste": "alto",
+   "esfuerzo": 3,
+   "alquiler": false,
+   "estilos": [
+    "japandi",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century"
+   ]
+  },
+  {
+   "id": "espejo_ventana",
+   "titulo": "Espejo de cuerpo entero junto a la ventana",
+   "porque": "Devuelve luz y sustituye a otro mueble.",
+   "categoria": "pared",
+   "tipo": "espejo",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "planta_resistente",
+   "titulo": "Una planta que aguante el olvido (sansevieria o poto)",
+   "porque": "Aporta vida y sobrevive a las épocas de exámenes.",
+   "categoria": "verde",
+   "tipo": "planta",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "mediterraneo",
+    "mid_century",
+    "biblioteca",
+    "minimal_oscuro"
+   ]
+  },
+  {
+   "id": "planta_colgante",
+   "titulo": "Poto colgante desde lo alto de una estantería",
+   "porque": "Verde sin gastar suelo ni mesa.",
+   "categoria": "verde",
+   "tipo": "planta",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "nordico",
+    "industrial",
+    "mediterraneo",
+    "biblioteca",
+    "japandi"
+   ]
+  },
+  {
+   "id": "cama_sin_vista",
+   "titulo": "Que desde la cama no se vea la pantalla",
+   "porque": "Separar visualmente estudio y descanso ayuda a desconectar; una estantería baja puede bastar.",
+   "categoria": "descanso",
+   "tipo": "estanteria",
+   "coste": "gratis",
+   "esfuerzo": 2,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "movil_lejos",
+   "titulo": "Cargar el móvil lejos de la almohada",
+   "porque": "Menos pantalla antes de dormir y obliga a levantarte con la alarma.",
+   "categoria": "descanso",
+   "tipo": null,
+   "coste": "gratis",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "rincon_leer",
+   "titulo": "Un asiento que no sea ni la cama ni la silla de estudio",
+   "porque": "Un puf o butaca crea un tercer modo para leer o llamar.",
+   "categoria": "descanso",
+   "tipo": "puff",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "lectura_butaca",
+   "titulo": "Rincón de lectura con butaca y lámpara de pie",
+   "porque": "Si caben unos 80x100 cm libres, es lo que más cambia la sensación del cuarto.",
+   "categoria": "descanso",
+   "tipo": "butaca",
+   "coste": "medio",
+   "esfuerzo": 2,
+   "alquiler": true,
+   "estilos": [
+    "biblioteca",
+    "mid_century",
+    "nordico",
+    "mediterraneo",
+    "japandi"
+   ]
+  },
+  {
+   "id": "balda_orgullo",
+   "titulo": "Una sola balda para lo que te representa",
+   "porque": "Proyectos, recuerdos y libros favoritos con tope de espacio, no repartidos.",
+   "categoria": "personal",
+   "tipo": "balda",
+   "coste": "bajo",
+   "esfuerzo": 1,
+   "alquiler": false,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  },
+  {
+   "id": "olor_sonido",
+   "titulo": "Cuidar también olor y sonido",
+   "porque": "Ventilar a diario y un altavoz pequeño cambian la experiencia más que un adorno.",
+   "categoria": "personal",
+   "tipo": null,
+   "coste": "gratis",
+   "esfuerzo": 1,
+   "alquiler": true,
+   "estilos": [
+    "japandi",
+    "nordico",
+    "industrial",
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "mid_century",
+    "mediterraneo",
+    "biblioteca"
+   ]
+  }
+ ],
+ "productos": [
+  {
+   "nombre": "LAGKAPTEN / ADILS escritorio blanco 120x60",
+   "tienda": "IKEA",
+   "tipo": "escritorio",
+   "precio": 39,
+   "ancho": 120,
+   "fondo": 60,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/lagkapten-adils-escritorio-blanco-s29416758/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-22",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "LAGKAPTEN / ADILS escritorio blanco 140x60",
+   "tienda": "IKEA",
+   "tipo": "escritorio",
+   "precio": 49,
+   "ancho": 140,
+   "fondo": 60,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/lagkapten-adils-escritorio-blanco-s59417153/",
+   "estilos": [
+    "nordico",
+    "gamer_sobrio"
+   ],
+   "visto": "2026-12-22",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "MICKE escritorio blanco 73x50",
+   "tienda": "IKEA",
+   "tipo": "escritorio",
+   "precio": 49.99,
+   "ancho": 73,
+   "fondo": 50,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/micke-escritorio-blanco-30213076/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-22",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "LAGKAPTEN / ALEX escritorio blanco 120x60 con cajonera",
+   "tienda": "IKEA",
+   "tipo": "escritorio",
+   "precio": 96,
+   "ancho": 120,
+   "fondo": 60,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/lagkapten-alex-escritorio-blanco-s69416817/",
+   "estilos": [
+    "nordico",
+    "japandi",
+    "gamer_sobrio"
+   ],
+   "visto": "2026-12-22",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "MILLBERGET silla giratoria negra",
+   "tienda": "IKEA",
+   "tipo": "silla",
+   "precio": 79.99,
+   "ancho": null,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/millberget-silla-giratoria-murum-negro-70489394/",
+   "estilos": [
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "industrial"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "FLINTAN silla de trabajo beige",
+   "tienda": "IKEA",
+   "tipo": "silla",
+   "precio": 69.99,
+   "ancho": null,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/flintan-silla-trabajo-beige-70492202/",
+   "estilos": [
+    "japandi",
+    "nordico",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "MARKUS silla de trabajo gris oscuro",
+   "tienda": "IKEA",
+   "tipo": "silla",
+   "precio": 159,
+   "ancho": null,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/markus-silla-trabajo-vissle-gris-oscuro-70261150/",
+   "estilos": [
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "industrial"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "TERTIAL flexo blanco",
+   "tienda": "IKEA",
+   "tipo": "flexo",
+   "precio": 9.99,
+   "ancho": null,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/tertial-lampara-flexo-trabajo-blanco-70355455/",
+   "estilos": [
+    "nordico",
+    "industrial",
+    "gamer_sobrio"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "SKURUP flexo negro",
+   "tienda": "IKEA",
+   "tipo": "flexo",
+   "precio": 14.99,
+   "ancho": null,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/skurup-lampara-flexo-trabajo-negro-80516778/",
+   "estilos": [
+    "minimal_oscuro",
+    "industrial",
+    "gamer_sobrio"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "RANARP flexo hueso",
+   "tienda": "IKEA",
+   "tipo": "flexo",
+   "precio": 39.99,
+   "ancho": null,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/ranarp-lampara-flexo-trabajo-hueso-30231315/",
+   "estilos": [
+    "industrial",
+    "biblioteca",
+    "mid_century"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "BARLAST lámpara de pie negro/blanco",
+   "tienda": "IKEA",
+   "tipo": "lampara_pie",
+   "precio": 9.99,
+   "ancho": null,
+   "fondo": null,
+   "alto": 150,
+   "url": "https://www.ikea.com/es/es/p/barlast-lampara-pie-negro-blanco-10430368/",
+   "estilos": [
+    "minimal_oscuro",
+    "nordico"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "ÅRSTID lámpara de pie latón/blanco",
+   "tienda": "IKEA",
+   "tipo": "lampara_pie",
+   "precio": 49.99,
+   "ancho": null,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/arstid-lampara-pie-laton-blanco-00321317/",
+   "estilos": [
+    "biblioteca",
+    "mid_century",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "SINNERLIG lámpara de techo de bambú (27 cm)",
+   "tienda": "IKEA",
+   "tipo": "lampara_techo",
+   "precio": 29.99,
+   "ancho": 27,
+   "fondo": 27,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/sinnerlig-lampara-techo-bambu-a-mano-00508536/",
+   "estilos": [
+    "japandi",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "RANARP lámpara de techo negra (38 cm)",
+   "tienda": "IKEA",
+   "tipo": "lampara_techo",
+   "precio": 29.99,
+   "ancho": 38,
+   "fondo": 38,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/ranarp-lampara-techo-negro-20390951/",
+   "estilos": [
+    "industrial",
+    "minimal_oscuro"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "KABBLEKA tira LED cálida USB 3 m (cortar a 1 m)",
+   "tienda": "IKEA",
+   "tipo": "tira_led",
+   "precio": 9.99,
+   "ancho": 100,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/kabbleka-tira-iluminacion-led-con-usb-regulacion-intensidad-luminosa-70594601/",
+   "estilos": [
+    "minimal_oscuro",
+    "japandi",
+    "gamer_sobrio"
+   ],
+   "visto": "2026-12-23"
+  },
+  {
+   "nombre": "ORMANÄS tira LED inteligente 4 m color y blanco",
+   "tienda": "IKEA",
+   "tipo": "tira_led",
+   "precio": 25.99,
+   "ancho": 400,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/ormanas-tira-iluminacion-led-inteligente-regulac-lumin-inalambr-color-espectro-blanco-40497395/",
+   "estilos": [
+    "gamer_sobrio",
+    "minimal_oscuro"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "BILLY librería blanca 40x28x202",
+   "tienda": "IKEA",
+   "tipo": "estanteria",
+   "precio": 44.99,
+   "ancho": 40,
+   "fondo": 28,
+   "alto": 202,
+   "url": "https://www.ikea.com/es/es/p/billy-libreria-blanco-50522040/",
+   "estilos": [
+    "nordico",
+    "japandi",
+    "biblioteca"
+   ],
+   "visto": "2026-12-22",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "BILLY librería blanca 80x28x106",
+   "tienda": "IKEA",
+   "tipo": "estanteria",
+   "precio": 44.99,
+   "ancho": 80,
+   "fondo": 28,
+   "alto": 106,
+   "url": "https://www.ikea.com/es/es/p/billy-libreria-blanco-90522043/",
+   "estilos": [
+    "nordico",
+    "japandi",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-22",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "BAGGEBO librería blanca 50x25x160",
+   "tienda": "IKEA",
+   "tipo": "estanteria",
+   "precio": 27.99,
+   "ancho": 50,
+   "fondo": 25,
+   "alto": 160,
+   "url": "https://www.ikea.com/es/es/p/baggebo-libreria-blanco-20436713/",
+   "estilos": [
+    "nordico",
+    "industrial"
+   ],
+   "visto": "2026-12-22",
+   "color": "#f1efea",
+   "modelo": "baggebo"
+  },
+  {
+   "nombre": "LACK estante de pared blanco 110x26",
+   "tienda": "IKEA",
+   "tipo": "balda",
+   "precio": 14.99,
+   "ancho": 110,
+   "fondo": 26,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/lack-estante-pared-blanco-90282180/",
+   "estilos": [
+    "nordico",
+    "japandi",
+    "gamer_sobrio"
+   ],
+   "visto": "2026-12-22",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "MOSSLANDA estante para cuadros efecto roble 55",
+   "tienda": "IKEA",
+   "tipo": "balda",
+   "precio": 6.99,
+   "ancho": 55,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/mosslanda-estante-cuadros-efecto-roble-80589835/",
+   "estilos": [
+    "japandi",
+    "nordico",
+    "mid_century"
+   ],
+   "visto": "2026-12-22",
+   "color": "#c39a68"
+  },
+  {
+   "nombre": "SKÅDIS tablero perforado blanco 36x56",
+   "tienda": "IKEA",
+   "tipo": "tablero_perforado",
+   "precio": 9,
+   "ancho": 36,
+   "fondo": null,
+   "alto": 56,
+   "url": "https://www.ikea.com/es/es/p/skadis-tablero-perforado-blanco-50320805/",
+   "estilos": [
+    "nordico",
+    "gamer_sobrio",
+    "japandi"
+   ],
+   "visto": "2026-12-22",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "SKÅDIS tablero perforado madera 76x56",
+   "tienda": "IKEA",
+   "tipo": "tablero_perforado",
+   "precio": 15,
+   "ancho": 76,
+   "fondo": null,
+   "alto": 56,
+   "url": "https://www.ikea.com/es/es/p/skadis-tablero-perforado-madera-10347171/",
+   "estilos": [
+    "japandi",
+    "industrial",
+    "nordico"
+   ],
+   "visto": "2026-12-22",
+   "color": "#b8936a"
+  },
+  {
+   "nombre": "KNARREVIK mesita negra",
+   "tienda": "IKEA",
+   "tipo": "mesita",
+   "precio": 9.99,
+   "ancho": 37,
+   "fondo": 28,
+   "alto": 45,
+   "url": "https://www.ikea.com/es/es/p/knarrevik-mesita-noche-negro-00576318/",
+   "estilos": [
+    "minimal_oscuro",
+    "industrial",
+    "gamer_sobrio"
+   ],
+   "visto": "2026-12-22",
+   "color": "#1b1b1d"
+  },
+  {
+   "nombre": "KRONÖREN mesita de pino",
+   "tienda": "IKEA",
+   "tipo": "mesita",
+   "precio": 17.99,
+   "ancho": 39,
+   "fondo": 32,
+   "alto": 55,
+   "url": "https://www.ikea.com/es/es/p/kronoren-mesita-noche-pino-00610807/",
+   "estilos": [
+    "nordico",
+    "japandi",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-22",
+   "color": "#d6b283"
+  },
+  {
+   "nombre": "STORKLINTA cómoda 3 cajones efecto roble",
+   "tienda": "IKEA",
+   "tipo": "comoda",
+   "precio": 79,
+   "ancho": 70,
+   "fondo": 50,
+   "alto": 75,
+   "url": "https://www.ikea.com/es/es/p/storklinta-comoda-3-cajones-efecto-roble-70627531/",
+   "estilos": [
+    "japandi",
+    "nordico",
+    "mid_century"
+   ],
+   "visto": "2026-12-22",
+   "color": "#c39a68"
+  },
+  {
+   "nombre": "BRIMNES armario 2 puertas blanco",
+   "tienda": "IKEA",
+   "tipo": "armario",
+   "precio": 99.99,
+   "ancho": 78,
+   "fondo": 50,
+   "alto": 190,
+   "url": "https://www.ikea.com/es/es/p/brimnes-armario-con-2-puertas-blanco-40400478/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-22",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "VEVELSTAD estructura de cama blanca (colchón 135x190)",
+   "tienda": "IKEA",
+   "tipo": "cama",
+   "precio": 89.99,
+   "ancho": null,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/vevelstad-estructura-cama-blanco-00586751/",
+   "estilos": [
+    "nordico",
+    "japandi",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "BRIMNES cama con almacenaje blanca (colchón 90x200)",
+   "tienda": "IKEA",
+   "tipo": "cama",
+   "precio": 169,
+   "ancho": null,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/brimnes-estructura-cama-con-almacenaje-blanco-20400691/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "TIPHEDE alfombra natural/negro 120x180",
+   "tienda": "IKEA",
+   "tipo": "alfombra",
+   "precio": 9.99,
+   "ancho": 120,
+   "fondo": 180,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/tiphede-alfombra-natural-negro-40456757/",
+   "estilos": [
+    "nordico",
+    "industrial",
+    "minimal_oscuro"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "LOHALS alfombra de yute natural 160x230",
+   "tienda": "IKEA",
+   "tipo": "alfombra",
+   "precio": 69.99,
+   "ancho": 160,
+   "fondo": 230,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/lohals-alfombra-natural-50277393/",
+   "estilos": [
+    "japandi",
+    "mediterraneo",
+    "nordico"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "MAJGULL cortinas semiopacas gris claro, par",
+   "tienda": "IKEA",
+   "tipo": "cortina",
+   "precio": 59.99,
+   "ancho": 145,
+   "fondo": null,
+   "alto": 300,
+   "url": "https://www.ikea.com/es/es/p/majgull-cortinas-semiopacas-2-unidades-gris-claro-con-cinta-fruncir-90346752/",
+   "estilos": [
+    "nordico",
+    "japandi",
+    "minimal_oscuro"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "NISSEDAL espejo 40x150",
+   "tienda": "IKEA",
+   "tipo": "espejo",
+   "precio": 29.99,
+   "ancho": 40,
+   "fondo": null,
+   "alto": 150,
+   "url": "https://www.ikea.com/es/es/p/nissedal-espejo-blanco-30320316/",
+   "estilos": [
+    "nordico",
+    "japandi",
+    "minimal_oscuro"
+   ],
+   "visto": "2026-12-22",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "RÖDALM marco blanco 50x70",
+   "tienda": "IKEA",
+   "tipo": "cuadro",
+   "precio": 14.99,
+   "ancho": 50,
+   "fondo": null,
+   "alto": 70,
+   "url": "https://www.ikea.com/es/es/p/rodalm-marco-blanco-90548929/",
+   "estilos": [
+    "nordico",
+    "japandi",
+    "mid_century"
+   ],
+   "visto": "2026-12-22",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "FEJKA monstera artificial 12",
+   "tienda": "IKEA",
+   "tipo": "planta",
+   "precio": 4.99,
+   "ancho": null,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/fejka-planta-artificial-interior-exterior-monstera-60615232/",
+   "estilos": [
+    "nordico",
+    "mid_century",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "KJUGE puf con almacenaje beige grisáceo",
+   "tienda": "IKEA",
+   "tipo": "puff",
+   "precio": 12.99,
+   "ancho": null,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/kjuge-puf-con-almacenaje-oreryd-beige-grisaceo-60629677/",
+   "estilos": [
+    "japandi",
+    "nordico",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "POÄNG sillón respaldo bajo natural/beige",
+   "tienda": "IKEA",
+   "tipo": "butaca",
+   "precio": 89,
+   "ancho": null,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/poang-sillon-con-respaldo-bajo-natural-beige-katorp-natural-beige-s09551605/",
+   "estilos": [
+    "nordico",
+    "japandi",
+    "mid_century"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "PERJOHAN banco con almacenaje de pino 100 cm",
+   "tienda": "IKEA",
+   "tipo": "banco",
+   "precio": 59.99,
+   "ancho": 100,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/perjohan-banco-con-almacenaje-pino-60485339/",
+   "estilos": [
+    "nordico",
+    "mediterraneo",
+    "japandi"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "NMC Selitstyle panel de lamas roble claro 240x56,5",
+   "tienda": "Leroy Merlin",
+   "tipo": "panel_lamas",
+   "precio": 83.67,
+   "ancho": 56.5,
+   "fondo": null,
+   "alto": 240,
+   "url": "https://www.leroymerlin.es/productos/panel-de-pared-efecto-madera-nmc-selitstyle-pared-de-lamas-roble-claro-240-x-56-5-cm-95498693.html",
+   "estilos": [
+    "japandi",
+    "minimal_oscuro",
+    "gamer_sobrio"
+   ],
+   "visto": "2026-12-23",
+   "color": "#c39a68"
+  },
+  {
+   "nombre": "TORKIS cesto para colada flexible verde 35 l",
+   "tienda": "IKEA",
+   "tipo": "cesto",
+   "precio": 6.99,
+   "ancho": null,
+   "fondo": null,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/torkis-cesto-colada-flexible-verde-20579165/",
+   "estilos": [
+    "nordico",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-22"
+  },
+  {
+   "nombre": "BILLY librería negro efecto roble 40x28x202",
+   "tienda": "IKEA",
+   "tipo": "estanteria",
+   "precio": 54.99,
+   "ancho": 40,
+   "fondo": 28,
+   "alto": 202,
+   "url": "https://www.ikea.com/es/es/p/billy-libreria-negro-efecto-roble-70477334/",
+   "estilos": [
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "industrial"
+   ],
+   "visto": "2026-12-23",
+   "color": "#2b2522"
+  },
+  {
+   "nombre": "Palillería PVC efecto roble 260x15, caja de 7 lamas",
+   "tienda": "Leroy Merlin",
+   "tipo": "panel_lamas",
+   "precio": 98.25,
+   "ancho": 75,
+   "fondo": null,
+   "alto": 260,
+   "url": "https://www.leroymerlin.es/productos/revestimiento-de-pared-palilleria-efecto-3d-vinilico-pvc-roble-de-260x15cm-91661104.html",
+   "estilos": [
+    "japandi",
+    "minimal_oscuro",
+    "gamer_sobrio"
+   ],
+   "visto": "2026-12-23",
+   "color": "#a37a4e"
+  },
+  {
+   "nombre": "RÖDALM marco efecto roble 50x70",
+   "tienda": "IKEA",
+   "tipo": "cuadro",
+   "precio": 17.99,
+   "ancho": 50,
+   "fondo": null,
+   "alto": 70,
+   "url": "https://www.ikea.com/es/es/p/rodalm-marco-efecto-roble-60566401/",
+   "estilos": [
+    "japandi",
+    "nordico"
+   ],
+   "visto": "2026-12-23",
+   "color": "#c39a68"
+  }
+ ]
+}
