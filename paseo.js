@@ -15,7 +15,16 @@ export class Paseo {
   }
   activo() { return this.v.modo === 'dentro' && this.v.lienzo.offsetParent !== null; }
   parar() { this.pulsadas.clear(); this.palanca = [0, 0]; }
-  arrancar() { if (this.moviendo) return; this.moviendo = true; this.t = performance.now() - 16; requestAnimationFrame(t => this.paso(t)); }
+  // El encuadre empieza en una esquina, a veces encajonado entre muebles: al dar el primer paso se sale a la zona libre más grande
+  salir() {
+    const { cam, oc, e } = this.v, G = 8, nx = Math.ceil(e.sala.ancho / G), nz = Math.ceil(e.sala.fondo / G), zona = new Int32Array(nx * nz).fill(-1), tam = [];
+    for (let i = 0; i < nx * nz; i++) if (this.choque((i % nx + .5) * G, (Math.floor(i / nx) + .5) * G) > 0) zona[i] = -2;
+    for (let i = 0; i < nx * nz; i++) if (zona[i] === -1) { const k = tam.length, P = [i]; zona[i] = k; let n = 0; while (P.length) { const c = P.pop(), x = c % nx; n++; for (const v of [x ? c - 1 : -1, x < nx - 1 ? c + 1 : -1, c - nx, c + nx]) if (v >= 0 && v < nx * nz && zona[v] === -1) { zona[v] = k; P.push(v); } } tam.push(n); }
+    if (!tam.length) return; const buena = tam.indexOf(Math.max(...tam)), X = cam.position.x * 100, Z = cam.position.z * 100; let m = null;
+    for (let i = 0; i < nx * nz; i++) if (zona[i] === buena) { const x = (i % nx + .5) * G, z = (Math.floor(i / nx) + .5) * G, d = Math.hypot(x - X, z - Z); if (!m || d < m.d) m = { x, z, d }; }
+    if (m.d <= G) return; const d = oc.target.clone().sub(cam.position).normalize(); cam.position.x = m.x / 100; cam.position.z = m.z / 100; this.apuntar(d);
+  }
+  arrancar() { if (this.moviendo) return; if (!this.fuera) { this.fuera = true; this.salir(); } this.moviendo = true; this.t = performance.now() - 16; requestAnimationFrame(t => this.paso(t)); }
   // Gira la cabeza sin mover los pies (radianes)
   mirar(giro, alza) {
     const { cam, oc } = this.v, d = oc.target.clone().sub(cam.position).normalize(), a = Math.atan2(d.x, d.z) + giro, b = Math.max(-1.35, Math.min(1.35, Math.asin(Math.max(-1, Math.min(1, d.y))) + alza));
