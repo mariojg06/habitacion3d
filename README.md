@@ -21,6 +21,7 @@ HTML, CSS y JavaScript sin compilar, con [three.js](https://threejs.org) para el
 |---|---|
 | `main.js` | Pantallas, botones y guardado |
 | `escena.js` | Cámara, luces, sombras y arrastre |
+| `iacuarto.js` | Texto para tu IA y montaje de su respuesta |
 | `misfotos.js` | Guía y fotos de la habitación real |
 | `paseo.js` | Andar por dentro con WASD o mando táctil |
 | `sala.js` | Paredes, suelo, puertas y ventanas |

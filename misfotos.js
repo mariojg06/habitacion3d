@@ -1,5 +1,6 @@
 // Versión web: guía para fotografiar la habitación y un hueco por foto. Se guardan en el navegador (IndexedDB) y no se envían a ningún sitio.
 import { paredes, puntos, dentro } from './sala.js';
+import { textoIA, sacarJSON, montarIA } from './iacuarto.js';
 
 const LADO = 1600; let bd;
 const abrirBD = () => bd ??= new Promise((si, no) => { const r = indexedDB.open('h3d-fotos', 1); r.onupgradeneeded = () => r.result.createObjectStore('f'); r.onsuccess = () => si(r.result); r.onerror = () => { bd = null; no(r.error); }; });
@@ -43,9 +44,9 @@ export class MisFotos {
     const elegir = (q, t, c) => h('label', { className: 'boton ' + c }, t, h('input', { type: 'file', accept: 'image/*', 'aria-label': `${t}: ${q.t}`, onchange: ev => subir(q, ev.target.files[0]) }));
     const hueco = q => { const b = F.get(q.id), m = h('div', { className: 'mini' }); m.innerHTML = plano(s, q); return h('article', { className: 'tar foto', ondragover: ev => ev.preventDefault(), ondrop: ev => { ev.preventDefault(); subir(q, ev.dataTransfer.files[0]); } }, b ? h('img', { src: this.url(b), alt: q.t }) : '', h('div', { className: 'cab' }, m, h('div', {}, h('h3', {}, q.t), h('p', { className: 'sua peq' }, q.d))), h('div', { className: 'fila' }, elegir(q, b ? 'Cambiar' : 'Subir foto', b ? '' : 'pri'), b && h('button', { onclick: () => this.comparar(q.id) }, 'Comparar con el 3D'), b && h('button', { className: 'pel', onclick: () => quitar(q) }, 'Quitar'))); };
     const grupo = (g, t, d) => [h('h2', {}, t), h('p', { className: 'sua' }, d), h('div', { className: 'rej' }, Q.filter(q => q.grupo === g).map(hueco))];
-    pon(el, h('h1', {}, 'Fotos de tu habitación'), h('p', {}, `Con ${n} fotos te apañas y con ${n * 2} lo tienes completo. Se tarda unos 10 minutos.`), h('p', { className: 'sua' }, 'Las fotos no montan la habitación solas: sirven para ponerlas al lado del 3D y colocar cada cosa en su sitio. Las medidas las pones tú con un metro.'),
+    pon(el, h('h1', {}, 'Fotos de tu habitación'), h('p', {}, `Con ${n} fotos te apañas y con ${n * 2} lo tienes completo. Se tarda unos 10 minutos.`), h('p', { className: 'sua' }, 'Con ellas puedes hacer dos cosas: que tu propia IA monte el cuarto en 3D, o montarlo tú con la foto al lado.'),
       falla && h('p', { className: 'pel' }, 'Este navegador no deja guardar fotos. Prueba fuera del modo privado.'),
-      h('p', { className: 'sua' }, 'Se quedan en este navegador: no se suben a internet y nadie más las ve. Tampoco van en el archivo de "Descargar". Si diseñas en el ordenador, pasa antes las fotos del móvil.'),
+      h('p', { className: 'sua' }, 'Se quedan en este navegador: la web no las sube a internet. Solo salen si tú se las pasas a tu IA. Tampoco van en el archivo de "Descargar". Si diseñas en el ordenador, pasa antes las fotos del móvil.'),
       h('h2', {}, 'Paso a paso'), h('ol', { className: 'pasos' }, [
         ['Prepara el cuarto.', 'De día, con la persiana subida y el armario cerrado. Aparta solo lo que tape esquinas o rodapiés.'],
         ['Quita lo privado.', 'Documentos, cartas, la etiqueta del router y pantallas encendidas.'],
@@ -54,9 +55,30 @@ export class MisFotos {
         [`Haz las ${n} fotos de esquina.`, 'Desde cada esquina hacia la contraria, que se vean suelo y techo.'],
         [`Haz las ${n} fotos de pared.`, 'De frente a cada una. Si no cabe entera, saca la parte con más cosas.'],
         ['Mide.', 'Largo de las paredes, altura del techo, y ancho y posición de puerta y ventana.'],
-        ['Súbelas y compara.', 'Cada foto en su hueco. "Comparar con el 3D" pone la cámara en el mismo sitio.']].map(([a, b]) => h('li', {}, h('b', {}, a), ' ' + b))),
-      h('div', { className: 'barraP', style: 'max-width:380px' }, h('i', { style: `width:${Math.round(hechas / basicas.length * 100)}%` })), h('p', { className: 'sua' }, `${hechas} de ${basicas.length} fotos hechas`), h('div', { className: 'fila' }, h('button', { onclick: () => { location.hash = 'sala'; } }, 'Poner mis medidas')),
-      ...grupo('esquinas', `Imprescindibles: ${n} esquinas`, 'El punto del plano eres tú y el triángulo, hacia dónde enfocas.'), ...grupo('paredes', `Recomendadas: ${n} paredes`, 'Ayudan a colocar ventanas, enchufes y cuadros.'), ...grupo('extras', 'Si quieres más detalle', 'Opcionales.'));
+        ['Súbelas.', 'Cada foto en su hueco. Después, al final de la página, móntalas con tu IA o compáralas con el 3D.']].map(([a, b]) => h('li', {}, h('b', {}, a), ' ' + b))),
+      h('div', { className: 'barraP', style: 'max-width:380px' }, h('i', { style: `width:${Math.round(hechas / basicas.length * 100)}%` })), h('p', { className: 'sua' }, `${hechas} de ${basicas.length} fotos hechas`), h('div', { className: 'fila' }, h('button', { onclick: () => { location.hash = 'sala'; } }, 'Poner mis medidas'), h('button', { onclick: () => el.querySelector('#conIA').scrollIntoView() }, 'Montar con mi IA')),
+      this.aviso(h),
+      ...grupo('esquinas', `Imprescindibles: ${n} esquinas`, 'El punto del plano eres tú y el triángulo, hacia dónde enfocas.'), ...grupo('paredes', `Recomendadas: ${n} paredes`, 'Ayudan a colocar ventanas, enchufes y cuadros.'), ...grupo('extras', 'Si quieres más detalle', 'Opcionales.'), ...this.conIA(h, Q, F));
+  }
+  // Lo que queda por revisar después de montar el cuarto con la IA
+  aviso(h) { const r = this.montado; if (!r || r.id !== this.id()) return ''; return h('div', { className: 'tar', id: 'montado', style: 'max-width:68ch;margin-top:18px' }, h('h3', {}, `Habitación montada con ${r.n} muebles`), h('p', {}, 'Es una aproximación. Compárala con tus fotos y corrige lo que no cuadre.'), h('ul', {}, [...r.notas, ...r.dudas.map(d => 'Comprueba con el metro: ' + d)].map(t => h('li', {}, t))), h('div', { className: 'fila' }, h('button', { className: 'pri', onclick: () => { location.hash = 'diseno'; } }, 'Ver en 3D'))); }
+  conIA(h, Q, F) {
+    const { decir } = this.d, est = this.d.estado(), hay = Q.filter(q => F.has(q.id)), medido = !est.provisional, texto = textoIA(est.sala, medido, hay.map(q => q.t));
+    const T = h('textarea', { className: 'textoIA', readOnly: true, value: texto, rows: 5, 'aria-label': 'Texto para la IA' }), R = h('textarea', { className: 'textoIA', rows: 6, placeholder: 'Pega aquí la respuesta de la IA', 'aria-label': 'Respuesta de la IA' });
+    const copiar = async () => { try { await navigator.clipboard.writeText(texto); decir('Texto copiado'); } catch { T.focus(); T.select(); decir(document.execCommand('copy') ? 'Texto copiado' : 'Selecciona el texto y cópialo'); } };
+    const montar = async () => { try { const r = montarIA(sacarJSON(R.value), est.sala, medido); if (!r.diseno.muebles.length && !confirm('La IA no ha puesto ningún mueble. ¿Montar la habitación vacía?')) return; const id = this.id(); if (id) r.diseno.sala.fotos = id; await this.d.montar(r.diseno, medido, () => { this.montado = { id: this.id(), n: r.diseno.muebles.length, notas: r.notas, dudas: r.dudas }; }); document.querySelector('#montado')?.scrollIntoView({ block: 'center' }); decir('Habitación montada'); } catch (x) { decir('No se ha podido: ' + x.message); } };
+    return [h('h2', { id: 'conIA' }, 'Montar el cuarto con tu IA'), h('p', { className: 'sua' }, 'Sirve cualquiera que acepte fotos: ChatGPT, Claude, Gemini... Al hacerlo, tus fotos salen de este navegador y van a esa IA. Mira antes que no se vea nada privado.'),
+      h('ol', { className: 'pasos' },
+        h('li', {}, h('b', {}, medido ? 'Tus medidas ya están puestas.' : 'Pon tus medidas.'), medido ? ' Irán en el texto.' : ' Puedes saltártelo, pero sin medidas la IA calcula a ojo y se equivoca más.', medido ? '' : h('div', { className: 'fila' }, h('button', { onclick: () => { location.hash = 'sala'; } }, 'Poner mis medidas'))),
+        h('li', {}, h('b', {}, 'Guarda las fotos con su nombre escrito.'), ' Así la IA sabe qué pared es cada una.', h('div', { className: 'fila' }, h('button', { disabled: !hay.length, onclick: () => this.sacar(hay, F).catch(x => x.name !== 'AbortError' && decir('No se ha podido: ' + x.message)) }, hay.length ? hay.length > 1 ? `Guardar mis ${hay.length} fotos` : 'Guardar mi foto' : 'Sube antes alguna foto'))),
+        h('li', {}, h('b', {}, 'Copia este texto'), ' y pégalo en un chat nuevo de tu IA, junto con todas las fotos.', T, h('div', { className: 'fila' }, h('button', { className: 'pri', onclick: copiar }, 'Copiar texto'))),
+        h('li', {}, h('b', {}, 'Pega aquí lo que te conteste.'), ' Se crea un diseño nuevo; el que tienes abierto no se toca.', R, h('div', { className: 'fila' }, h('button', { className: 'pri', onclick: montar }, 'Montar mi habitación'))))];
+  }
+  async rotular(b, t) { const im = await createImageBitmap(b), c = document.createElement('canvas'), a = Math.round(Math.max(im.width, im.height) * .045); c.width = im.width; c.height = im.height + a; const x = c.getContext('2d'); x.fillStyle = '#000'; x.fillRect(0, 0, c.width, a); x.fillStyle = '#fff'; x.font = `${Math.round(a * .62)}px sans-serif`; x.textBaseline = 'middle'; x.fillText(t, a * .4, a / 2); x.drawImage(im, 0, a); im.close(); return new Promise((si, no) => c.toBlob(r => r ? si(r) : no(Error('no se ha podido preparar la foto')), 'image/jpeg', .85)); }
+  async sacar(hay, F) { // en el móvil, el menú de compartir; en el ordenador, a Descargas
+    const L = await Promise.all(hay.map(async (q, i) => new File([await this.rotular(F.get(q.id), q.esquina != null ? `${q.t} (foto hecha desde esta esquina)` : q.t)], `${i + 1} ${q.t}.jpg`, { type: 'image/jpeg' })));
+    if (matchMedia('(pointer:coarse)').matches && navigator.canShare?.({ files: L })) return navigator.share({ files: L });
+    for (const f of L) { this.d.bajar(f, f.name); await new Promise(r => setTimeout(r, 350)); } this.d.decir('Fotos en tu carpeta de Descargas. Si el navegador pregunta, permite varias descargas.');
   }
   // La foto se queda flotando sobre el 3D y la cámara se pone donde se hizo
   async comparar(id) {

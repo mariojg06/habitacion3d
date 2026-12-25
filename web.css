@@ -13,3 +13,4 @@ header{height:auto;flex-wrap:wrap;gap:0;padding:6px 10px 0}#proy{order:-1;width:
 #refoto{position:absolute;right:12px;top:58px;width:min(300px,46%);margin:0;background:#0c0c0de6;border:1px solid #4a4a50;border-radius:8px;overflow:hidden;z-index:2}#refoto.grande{width:min(560px,calc(100% - 24px))}#refoto img{display:block;width:100%;max-height:60vh;object-fit:contain}#refoto figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:6px 8px;font-size:13px}#refoto span{flex:1 1 90px}#refoto button{padding:3px 9px;min-height:30px}
 @media(max-width:700px){#refoto{left:10px;right:auto}#refoto button{min-height:36px}#refoto img{max-height:30vh}}
 #p-misfotos .rej{align-items:start}
+.textoIA{display:block;width:100%;margin:8px 0;padding:10px;background:var(--p);color:var(--t);border:1px solid var(--b);border-radius:6px;font:13px/1.45 ui-monospace,Consolas,monospace;resize:vertical}#montado li{margin:4px 0}
