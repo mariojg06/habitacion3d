@@ -6,6 +6,7 @@ Diseña tu habitación en 3D desde el navegador, sin registrarte ni instalar nad
 
 - Pon tus medidas, puertas, ventanas, pilares y vigas.
 - Coloca muebles y mira la habitación de día, al atardecer o de noche.
+- Sube fotos de tu cuarto siguiendo la guía y compáralas con el 3D. No salen de tu navegador.
 - Contesta la encuesta y recibe tres propuestas de distribución.
 - Entra y paséate con WASD, o con el mando en pantalla si usas el móvil.
 - Guarda una imagen o descarga el diseño en un archivo.
@@ -20,6 +21,7 @@ HTML, CSS y JavaScript sin compilar, con [three.js](https://threejs.org) para el
 |---|---|
 | `main.js` | Pantallas, botones y guardado |
 | `escena.js` | Cámara, luces, sombras y arrastre |
+| `misfotos.js` | Guía y fotos de la habitación real |
 | `paseo.js` | Andar por dentro con WASD o mando táctil |
 | `sala.js` | Paredes, suelo, puertas y ventanas |
 | `muebles.js`, `modelos.js` | Muebles creados por código |

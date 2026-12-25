@@ -8,3 +8,8 @@ body{height:100dvh}.acc button{flex:1 1 auto}
 header{height:auto;flex-wrap:wrap;gap:0;padding:6px 10px 0}#proy{order:-1;width:100%}#proy select{width:100%;min-height:38px}nav{height:42px;flex:1 0 100%}
 #avisos{max-height:26%}.pag{padding:20px 16px 60px}
 }
+.pasos{max-width:68ch;padding-left:22px}.pasos li{margin:7px 0}.foto{padding:0;overflow:hidden}.foto>img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.foto .cab{display:flex;gap:12px;padding:14px 16px 0}.foto .cab p{margin:0}.foto .mini:empty{display:none}.foto .fila{padding:0 16px 6px}
+.boton{position:relative;overflow:hidden;border:1px solid var(--b);border-radius:6px;padding:6px 11px;background:var(--p);cursor:pointer}.boton.pri{background:var(--a);border-color:var(--a)}.boton input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}.boton:has(:focus-visible){outline:2px solid var(--t);outline-offset:1px}
+#refoto{position:absolute;right:12px;top:58px;width:min(300px,46%);margin:0;background:#0c0c0de6;border:1px solid #4a4a50;border-radius:8px;overflow:hidden;z-index:2}#refoto.grande{width:min(560px,calc(100% - 24px))}#refoto img{display:block;width:100%;max-height:60vh;object-fit:contain}#refoto figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:6px 8px;font-size:13px}#refoto span{flex:1 1 90px}#refoto button{padding:3px 9px;min-height:30px}
+@media(max-width:700px){#refoto{left:10px;right:auto}#refoto button{min-height:36px}#refoto img{max-height:30vh}}
+#p-misfotos .rej{align-items:start}
