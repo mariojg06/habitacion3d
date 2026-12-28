@@ -161,14 +161,14 @@
           ]
         },
         {
-          "id": "num_monitores",
+          "id": "num_monitores", "minimo": 0, "maximo": 4,
           "texto": "¿Cuántos monitores quieres en la mesa, sin contar el portátil?",
           "ayuda": "Los que quieras tener al final, aunque hoy tengas otros. Pon 0 si ninguno.",
           "tipo": "numero",
           "opciones": []
         },
         {
-          "id": "altura_personal",
+          "id": "altura_personal", "minimo": 100, "maximo": 230,
           "texto": "¿Cuánto mides, en centímetros?",
           "ayuda": "Sirve para el largo de la cama, la altura de la mesa y la de la pantalla.",
           "tipo": "numero",
