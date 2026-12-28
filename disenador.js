@@ -19,6 +19,20 @@ const holgura = o => ({ cama: 0, escritorio: min('silla_retranqueo', 60), armari
 export function zonaPuerta(s, h) { const w = paredes(s)[h.pared]; if (!w) return null; const p = (t, n) => [w.a[0] + w.dx * t + w.nx * n, w.a[1] + w.dz * t + w.nz * n]; return [p(h.pos, 0), p(h.pos + h.ancho, 0), p(h.pos + h.ancho, h.ancho), p(h.pos, h.ancho)]; }
 const cabe = (s, P) => { const cx = P.reduce((a, p) => a + p[0], 0) / 4, cz = P.reduce((a, p) => a + p[1], 0) / 4, k = .985; return P.every((p, i) => { const q = P[(i + 1) % 4]; return [p, [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]].every(t => dentro(s, cx + (t[0] - cx) * k, cz + (t[1] - cz) * k)); }); };
 
+// Puertas y ventanas que ocupan el mismo trozo de pared
+export function pisados(s) { const ps = paredes(s), L = []; s.huecos.forEach((a, i) => s.huecos.slice(i + 1).forEach(b => { if (a.pared !== b.pared || !ps[a.pared] || a.pos >= b.pos + b.ancho || b.pos >= a.pos + a.ancho || (a.alfeizar ?? 0) >= (b.alfeizar ?? 0) + b.alto || (b.alfeizar ?? 0) >= (a.alfeizar ?? 0) + a.alto) return; const l = ps[a.pared].letra; L.push(a.tipo === b.tipo ? `Dos ${a.tipo}s de la pared ${l} se pisan.` : `La puerta y la ventana de la pared ${l} se pisan.`); })); return [...new Set(L)]; }
+// Pone el mueble nuevo en un hueco libre: los que van con la espalda a la pared, pegados a una; el resto, cerca del centro; si no hay, lo deja donde estaba y devuelve false
+export function sitioLibre(e, o) {
+  if (!enSuelo(o) || C[o.tipo].pared) return true; const s = e.sala, M = [...e.muebles.filter(enSuelo), ...salientes(s).filter(p => p.y < o.h)].map(m => esquinas(m)), Z = s.huecos.filter(h => h.tipo === 'puerta').map(h => zonaPuerta(s, h)).filter(Boolean), P = [], x0 = o.x, z0 = o.z, r0 = o.rot;
+  if (/^(cama|escritorio|armario|comoda|estanteria|mesita)$/.test(o.tipo)) for (const w of paredes(s)) for (let i = 0; i * 5 < w.L / 2; i++) for (const t of i ? [w.L / 2 - i * 5, w.L / 2 + i * 5] : [w.L / 2]) {
+    if (C[o.tipo].alto && s.huecos.some(h => h.tipo === 'ventana' && h.pared === w.i && t + o.w / 2 > h.pos && t - o.w / 2 < h.pos + h.ancho)) continue; // no tapar la ventana
+    P.push([w.a[0] + w.dx * t + w.nx * (o.d / 2 + 2.5), w.a[1] + w.dz * t + w.nz * (o.d / 2 + 2.5), w.rot * 180 / Math.PI]);
+  }
+  const G = []; for (let x = 10; x < s.ancho; x += 5) for (let z = 10; z < s.fondo; z += 5) G.push([x, z, r0, Math.hypot(x - x0, z - z0)]); G.sort((a, b) => a[3] - b[3]);
+  for (const [x, z, r] of [...P, ...G, ...G.map(q => [q[0], q[1], r0 + 90])]) { o.x = x; o.z = z; o.rot = r; const Q = esquinas(o, 2); if (cabe(s, Q) && ![...M, ...Z].some(m => solapan(Q, m, 0))) return true; }
+  o.x = x0; o.z = z0; o.rot = r0; return false;
+}
+
 export function revisar(e) { // avisos de la escena actual
   const a = [], s = e.sala, M = e.muebles.filter(enSuelo), ps = paredes(s);
   for (const o of M) if (!cabe(s, esquinas(o))) a.push({ g: 2, id: o.id, t: `${o.nombre} se sale de la habitación o atraviesa una pared.` });
@@ -34,6 +48,7 @@ export function revisar(e) { // avisos de la escena actual
       for (const v of s.huecos.filter(h => h.tipo === 'ventana')) { const w = ps[v.pared]; if (!w) continue; const f2 = Math.sin(o.rot * Math.PI / 180) * w.nx + Math.cos(o.rot * Math.PI / 180) * w.nz; if (f2 < -.8) a.push({ g: 0, id: o.id, t: 'La ventana queda a tu espalda: habrá reflejos en la pantalla. Mejor de lado.' }); } }
   }
   for (const p of salientes(s)) for (const o of e.muebles) if (o.y < p.y + p.h && o.y + o.h > p.y + 1 && !C[o.tipo].encima && !C[o.tipo].plano && solapan(esquinas(p), esquinas(o), 2)) a.push({ g: 2, id: o.id, t: `${o.nombre} choca con ${p.nombre === 'Viga' ? 'la viga' : 'el pilar'}.` });
+  for (const t of pisados(s)) a.push({ g: 1, t });
   if (!e.muebles.some(o => C[o.tipo].luz)) a.push({ g: 0, t: 'No hay ninguna lámpara: de noche estará a oscuras.' });
   const v = new Set(); return a.filter(x => !v.has(x.t) && v.add(x.t)).sort((x, y) => y.g - x.g);
 }

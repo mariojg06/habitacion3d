@@ -93,6 +93,11 @@ export class Vista {
 // Reglas de colocación al arrastrar: pared, encima de otro mueble, techo o suelo con imán a la pared
 export function apoyar(e, o) { const c = CATALOGO[o.tipo]; if (!c.encima) return; let y = 0; for (const m of e.muebles) { const s = CATALOGO[m.tipo].sup; if (m.tipo === 'radiador' && o.tipo === 'peluche') { const a = m.rot * Math.PI / 180; if (Math.hypot(o.x - m.x, o.z - m.z) < m.w / 2) y = Math.max(y, m.y + m.h); continue; } if (!s || m === o) continue; const a = m.rot * Math.PI / 180, dx = o.x - m.x, dz = o.z - m.z, x = dx * Math.cos(a) - dz * Math.sin(a), z = dx * Math.sin(a) + dz * Math.cos(a); if (Math.abs(x) <= m.w / 2 && Math.abs(z) <= m.d / 2) y = Math.max(y, m.y + s(m)); } o.y = y; }
 export function aPared(e, o, x, z) { let m = null; for (const w of paredes(e.sala)) { const t = Math.max(Math.min(o.w / 2, w.L / 2), Math.min(w.L - Math.min(o.w / 2, w.L / 2), (x - w.a[0]) * w.dx + (z - w.a[1]) * w.dz)), px = w.a[0] + w.dx * t, pz = w.a[1] + w.dz * t, d = Math.hypot(x - px, z - pz); if (!m || d < m.d) m = { d, w, px, pz }; } const s = o.d / 2 + (o.tipo === 'cortina' ? 2 : 0); o.x = m.px + m.w.nx * s; o.z = m.pz + m.w.nz * s; o.rot = m.w.rot * 180 / Math.PI; o.pared = m.w.letra; }
+// Colocar con números o flechas: sin imán y sin salirse. Devuelve si se ha podido mover
+export function colocarEn(e, o, x, z) {
+  const antes = [o.x, o.z], fuera = (x, z) => esquinas({ ...o, x, z }, -.5).some(p => !dentro(e.sala, ...p)); if (CATALOGO[o.tipo].pared) aPared(e, o, x, z); else { if (!dentro(e.sala, x, z) || (fuera(x, z) && !fuera(o.x, o.z))) return false; o.x = Math.round(x * 10) / 10; o.z = Math.round(z * 10) / 10; apoyar(e, o); }
+  return Math.hypot(o.x - antes[0], o.z - antes[1]) > .01;
+}
 function mover(v, a, rc, corte) {
   const o = a.o, e = v.e, c = CATALOGO[o.tipo], q = corte(a.y); if (!q) return; const x = q.x * 100 + a.dx, z = q.z * 100 + a.dz;
   if (c.pared) return aPared(e, o, x, z); if (!dentro(e.sala, x, z)) return; o.x = Math.round(x); o.z = Math.round(z); if (c.encima) return apoyar(e, o); if (c.techo || c.plano) return;
