@@ -165,7 +165,7 @@ let sondeo; async function pFotos() {
 
 // ---------- bienvenida: solo con el cuarto de ejemplo y hasta que se cierra una vez
 function bienvenida() {
-  if (!e.provisional || localStorage.getItem('h3d-hola')) return; const ya = () => { localStorage.setItem('h3d-hola', '1'); H.remove(); };
+  if (!e.provisional || nombre !== 'Habitación de ejemplo' || localStorage.getItem('h3d-hola')) return; const ya = () => { localStorage.setItem('h3d-hola', '1'); H.remove(); };
   const H = h('div', { id: 'hola', role: 'region', 'aria-labelledby': 'holaT' }, h('h2', { id: 'holaT' }, 'Diseña tu cuarto en 3D'), h('p', {}, 'Esto es un cuarto de ejemplo. Para hacer el tuyo:'), h('ol', {}, ['Pon tus medidas.', 'Coloca los muebles.', 'Míralo por dentro.'].map(t => h('li', {}, t))), h('div', { className: 'fila' }, h('button', { className: 'pri', onclick: () => { ya(); if (WEB) estrenarVacia('Mi habitación'); else location.hash = 'sala'; } }, 'Empezar con mi cuarto'), h('button', { onclick: ya }, 'Solo curiosear'))); $('#vista').append(H);
 }
 

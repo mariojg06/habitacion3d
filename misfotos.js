@@ -28,7 +28,7 @@ function plano(s, q) { // plano pequeño: punto = tú, triángulo = hacia dónde
   if (q.grupo === 'extras') return ''; const P = puntos(s), R = Math.max(s.ancho, s.fondo), k = 60 / R, X = v => (v * k + 6 + (60 - s.ancho * k) / 2).toFixed(1), Z = v => (v * k + 6 + (60 - s.fondo * k) / 2).toFixed(1);
   let x, z, tx = s.ancho / 2, tz = s.fondo / 2; if (q.esquina != null) { [x, z] = P[q.esquina]; const l = Math.hypot(tx - x, tz - z); x += (tx - x) / l * R * .07; z += (tz - z) / l * R * .07; } else { const f = enfrente(s, q.pared); x = f.px; z = f.pz; tx = f.x; tz = f.z; }
   const a = Math.atan2(tz - z, tx - x), L = R * .5, p = b => `${X(x + Math.cos(b) * L)},${Z(z + Math.sin(b) * L)}`;
-  return `<svg viewBox="0 0 72 72" width="72" height="72" aria-hidden="true"><polygon points="${P.map(v => X(v[0]) + ',' + Z(v[1])).join(' ')}" fill="none" stroke="#6a6a72" stroke-width="2"/><polygon points="${X(x)},${Z(z)} ${p(a - .5)} ${p(a + .5)}" fill="#e0a15c" opacity=".35"/><circle cx="${X(x)}" cy="${Z(z)}" r="4" fill="#e0a15c"/></svg>`;
+  return `<svg viewBox="0 0 72 72" width="72" height="72" aria-hidden="true"><polygon points="${P.map(v => X(v[0]) + ',' + Z(v[1])).join(' ')}" fill="none" stroke="#51615a" stroke-width="2"/><polygon points="${X(x)},${Z(z)} ${p(a - .5)} ${p(a + .5)}" fill="#24583f" opacity=".35"/><circle cx="${X(x)}" cy="${Z(z)}" r="4" fill="#24583f"/></svg>`;
 }
 
 export class MisFotos {

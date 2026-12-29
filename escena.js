@@ -22,12 +22,12 @@ export class Vista {
     this.lienzo = lienzo; this.alCambiar = alCambiar;
     const r = this.r = new THREE.WebGLRenderer({ canvas: lienzo, antialias: true, powerPreference: 'high-performance' });
     r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap; r.shadowMap.autoUpdate = false; r.toneMapping = THREE.AgXToneMapping; r.setPixelRatio(Math.min(devicePixelRatio, 1.5));
-    this.esc = new THREE.Scene(); this.esc.background = new THREE.Color('#17181b'); this.mundo = new THREE.Group(); this.esc.add(this.mundo);
+    this.esc = new THREE.Scene(); this.esc.background = new THREE.Color('#c5ddc4'); this.mundo = new THREE.Group(); this.esc.add(this.mundo);
     const pm = new THREE.PMREMGenerator(r); this.esc.environment = pm.fromScene(new RoomEnvironment(), .04).texture; RectAreaLightUniformsLib.init();
     this.cam = new THREE.PerspectiveCamera(45, 1, .03, 80); this.oc = new OrbitControls(this.cam, lienzo); this.oc.enableDamping = false; this.oc.addEventListener('change', () => this.pedir());
     this.hemi = new THREE.HemisphereLight('#dfe9f5', '#a58f76', .6); this.sol = new THREE.DirectionalLight('#fff', 3); this.sol.castShadow = true; this.sol.shadow.mapSize.set(2048, 2048); this.sol.shadow.bias = -.0004; this.sol.shadow.normalBias = .02; this.sol.shadow.radius = 3;
     this.esc.add(this.hemi, this.sol, this.sol.target); this.luces = new THREE.Group(); this.esc.add(this.luces);
-    this.caja = new THREE.LineSegments(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: '#e0a15c', depthTest: false })); this.caja.renderOrder = 9; this.caja.visible = false; this.esc.add(this.caja);
+    this.caja = new THREE.LineSegments(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: '#1a5cff', depthTest: false })); this.caja.renderOrder = 9; this.caja.visible = false; this.esc.add(this.caja);
     this.comp = new EffectComposer(r); this.comp.addPass(new RenderPass(this.esc, this.cam)); this.ao = new GTAOPass(this.esc, this.cam, 8, 8); this.ao.updateGtaoMaterial({ radius: .28, distanceExponent: 1.4, thickness: .6, scale: 1.1, samples: 12 }); this.comp.addPass(this.ao); this.comp.addPass(new OutputPass()); this.comp.addPass(new SMAAPass());
     this.muebles = new Map(); this.sel = null; this.modo = '3d'; this.tiny = new THREE.WebGLRenderTarget(2, 2);
     new ResizeObserver(() => this.tam()).observe(lienzo.parentElement); this.paseo = new Paseo(this); this.raton();
@@ -63,7 +63,7 @@ export class Vista {
     this.hemi.intensity = dia ? .55 : noche ? .10 : .24; this.hemi.groundColor.set(dia ? '#c9c0b4' : '#a58f76'); this.hemi.color.set(dia ? '#e9f0f8' : noche ? '#8d9ac0' : '#f0c6a4'); this.esc.environmentIntensity = dia ? .24 : noche ? .07 : .12;
     if (!noche) for (const q of this.sala.userData.portales) { const l = new THREE.RectAreaLight(dia ? '#e4eefb' : '#ffb482', dia ? 9 : 6, q.w, q.h); l.position.set(q.x + q.nx * .12, q.y, q.z + q.nz * .12); l.lookAt(q.x + q.nx * 2, q.y, q.z + q.nz * 2); this.luces.add(l); }
     const T = e.luzK <= 2700 ? '#ffc58f' : e.luzK <= 3200 ? '#ffd3a8' : '#fff0e0'; let n = 0; for (const q of this.lamparas()) { const l = new THREE.PointLight(q.color ?? T, q.W * (noche ? .30 : .22), 0, 2); l.position.set(q.x, q.y, q.z); if (n++ < 2 && !q.tira && !q.foco) { l.castShadow = true; l.shadow.mapSize.set(1024, 1024); l.shadow.bias = -.002; l.shadow.normalBias = .03; l.shadow.camera.near = .09; l.shadow.radius = 4; } this.luces.add(l); }
-    this.r.toneMappingExposure = dia ? 1.45 : noche ? 1.7 : 1.25; this.esc.background.set(this.modo === 'dentro' ? (dia ? '#cfdff0' : noche ? '#0a0e18' : '#f0b98e') : '#17181b');
+    this.r.toneMappingExposure = dia ? 1.45 : noche ? 1.7 : 1.25; this.esc.background.set(this.modo === 'dentro' ? (dia ? '#cfdff0' : noche ? '#0a0e18' : '#f0b98e') : dia ? '#c5ddc4' : noche ? '#bbcfba' : '#d2ecd1'); // tras el mapeo de tonos queda #c3ccc2, el verde de la página
   }
   marcar(id) { this.sel = id; const o = this.e?.muebles.find(o => o.id === id); this.caja.visible = !!o; if (o) { const p = esquinas(o, 1.5), v = [], y0 = o.y / 100 + .005, y1 = (o.y + o.h) / 100; for (let i = 0; i < 4; i++) { const a = p[i], b = p[(i + 1) % 4], f = (q, y) => v.push(q[0] / 100, y, q[1] / 100); f(a, y0); f(b, y0); f(a, y1); f(b, y1); f(a, y0); f(a, y1); } this.caja.geometry.dispose(); this.caja.geometry = new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute(v, 3)); } this.pedir(); }
   encuadrar(modo, k = 0) {
