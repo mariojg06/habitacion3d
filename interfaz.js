@@ -37,7 +37,7 @@ export function renovar(el, ...hijos) {
 // ---------- campos
 let serie = 0;
 // Fuera de rango se corrige y se dice; vacío o sin número, vuelve lo que había (salvo x.vacio)
-export function campo(t, v, f, { vacio, pista = '', ...x } = {}) {
+export function campo(t, v, f, { vacio, pista = '', limite = '', ...x } = {}) {
   const id = 'nota' + ++serie, avisar = (i, m) => { const nota = i.closest('label')?.nextElementSibling; if (!nota?.matches('.nota')) return; nota.setAttribute('role', m ? 'alert' : 'note'); nota.textContent = m || pista; nota.classList.toggle('mal', !!m); };
   const alCambiar = ev => {
     const i = ev.target; tocado = i;
@@ -45,7 +45,7 @@ export function campo(t, v, f, { vacio, pista = '', ...x } = {}) {
       if (i.type === 'checkbox') return f(i.checked); if (i.type !== 'number') return f(i.value);
       if (i.value === '') { if (vacio && !i.validity.badInput) { avisar(i); return f(null); } i.value = i.previo; return avisar(i, 'Escribe un número. He dejado el que había.'); }
       const c = +i.value, a = i.min === '' ? -1e9 : +i.min, b = i.max === '' ? 1e9 : +i.max, n = Math.max(a, Math.min(b, c)); i.value = i.previo = n; f(n);
-      const fin = i.isConnected ? +i.value : n, m = c < a ? `El mínimo es ${a}. He puesto ${fin}.` : c > b ? (fin === b ? `El máximo es ${b}. He puesto ${b}.` : `No cabe tanto. He puesto ${fin}.`) : Math.abs(fin - n) >= 1 ? `No cabe. He puesto ${fin}.` : ''; if (m && !i.isConnected) decir(m, true); else avisar(i, m);
+      const fin = i.isConnected ? +i.value : n, m = c < a ? `El mínimo es ${a}. He puesto ${fin}.` : c > b ? (fin === b ? `El máximo${limite && ' ' + limite} es ${b}. He puesto ${b}.` : `No cabe tanto. He puesto ${fin}.`) : Math.abs(fin - n) >= 1 ? `No cabe. He puesto ${fin}.` : ''; if (m && !i.isConnected) decir(m, true); else avisar(i, m);
     } finally { tocado = null; }
   };
   const i = h('input', { type: 'number', value: v, ...x, 'aria-describedby': id, onchange: alCambiar }); i.previo = v; if (x.type === 'checkbox') i.checked = !!v;

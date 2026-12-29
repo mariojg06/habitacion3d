@@ -9,7 +9,7 @@ const TECLAS = { KeyW: [0, 1], ArrowUp: [0, 1], KeyS: [0, -1], ArrowDown: [0, -1
 export class Paseo {
   constructor(vista) {
     this.v = vista; this.pulsadas = new Map(); this.correr = false; this.palanca = [0, 0]; this.moviendo = false;
-    addEventListener('keydown', ev => { this.correr = ev.shiftKey; if (!this.activo() || !TECLAS[ev.code] || ev.ctrlKey || ev.metaKey || ev.altKey || /INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName)) return; ev.preventDefault(); if (!ev.repeat || !this.pulsadas.has(ev.code)) this.pulsadas.set(ev.code, {}); this.arrancar(); });
+    addEventListener('keydown', ev => { this.correr = ev.shiftKey; if (!this.activo() || !TECLAS[ev.code] || ev.ctrlKey || ev.metaKey || ev.altKey || /INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName) || document.activeElement?.closest('header')) return; ev.preventDefault(); if (!ev.repeat || !this.pulsadas.has(ev.code)) this.pulsadas.set(ev.code, {}); this.arrancar(); });
     addEventListener('keyup', ev => { this.correr = ev.shiftKey; const q = this.pulsadas.get(ev.code); if (q) setTimeout(() => { if (this.pulsadas.get(ev.code) === q) this.pulsadas.delete(ev.code); }, 40); /* un toque corto da al menos un pasito */ });
     addEventListener('blur', () => this.parar()); document.addEventListener('visibilitychange', () => this.parar());
   }
