@@ -6,6 +6,7 @@ import { caja, cilindro, malla, tubo, barra, torno, cojin, escalarUV, uvMetros }
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { crear, EXTRA } from './modelos.js';
 import { azar, ruido, fbm } from './texturas.js';
+import { piezasDe, altoUtil, esPropio } from './propios.js';
 
 const n1 = ruido(101);
 const LUZ = (g, x, y, z, W, radio, extra = {}) => (g.userData.luces ??= []).push({ x, y, z, W, radio, ...extra });
@@ -129,8 +130,18 @@ const C = {
 };
 Object.assign(C, EXTRA);
 const MODELOS = crear({ LUZ, edredon, bombilla, pantallaTela, libros, maceta });
+// Muebles propios: se dibujan pieza a pieza. Tres tipos, según dónde van, para que valgan las reglas de suelo, pared y apoyo de los demás
+function porPiezas(g, o, w, d) {
+  for (const q of piezasDe(o)) {
+    const [x, y, z, W, H, D] = [q.x, q.y, q.z, q.w, q.h, q.d].map(v => v / 100), m = mat(q.m, q.c === 1 ? o.color : q.c === 2 ? o.color2 ?? o.color : q.c), X = x + W / 2 - w / 2, Z = z + D / 2 - d / 2;
+    if (q.f === 'cojin') { g.add(cojin(W, H, D, m, X, y, Z)); continue; } if (q.f === 'caja') { g.add(caja(W, H, D, m, X, y, Z, { r: q.m === 'tela' ? .02 : .003 })); continue; }
+    const c = new THREE.CylinderGeometry(.5, .5, 1, 40); if (q.e === 'x') c.rotateZ(Math.PI / 2); if (q.e === 'z') c.rotateX(Math.PI / 2); c.scale(W, H, D); g.add(malla(c, m, X, y + H / 2, Z));
+  }
+}
+const mio = extra => ({ n: 'Mueble propio', c: 'Propios', oculto: true, w: 60, d: 40, h: 60, col: ['madera', 'metal'], f: porPiezas, ...extra });
+C.propio = mio({ sup: altoUtil }); C.propio_pared = mio({ pared: true, y: 100 }); C.propio_encima = mio({ encima: true });
 export const CATALOGO = C;
-export const CATEGORIAS = [...new Set(Object.values(C).map(c => c.c))];
+export const CATEGORIAS = [...new Set(Object.values(C).filter(c => !c.oculto).map(c => c.c))];
 const BASE = { madera: '#b98d5f', textil: '#7d8790', textil2: '#c9b79c', metal: '#26272a', ceramica: '#d8cfc0' };
 export const COLOR_BASE = BASE;
 
@@ -142,7 +153,7 @@ export function nuevo(tipo, extra = {}) {
 }
 export function pintar(o, paleta) { pintarBase(o, paleta); if (o.tipo === 'tablero_perforado' && o.color !== '#b8936a') o.color = '#f1efea'; return o; } // el SKÅDIS solo se vende en madera o blanco
 function pintarBase(o, paleta) { // aplica la paleta de un estilo
-  if (['radiador', 'tira_led', 'lampara_techo'].includes(o.tipo)) return o;
+  if (['radiador', 'tira_led', 'lampara_techo'].includes(o.tipo) || esPropio(o)) return o;
   C[o.tipo].col.forEach((k, i) => { if (paleta[k]) o['color' + (i ? i + 1 : '')] = paleta[k]; }); return o;
 }
 export function construirMueble(o) {

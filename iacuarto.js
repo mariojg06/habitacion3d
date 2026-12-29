@@ -4,9 +4,10 @@ import { paredes, puntos, dentro } from './sala.js';
 import { CATALOGO as C, nuevo } from './muebles.js';
 import { NOMBRES } from './modelos.js';
 import { apoyar, aPared } from './escena.js';
+import { FORMAS, FORMATO_PIEZAS, VA, HACE, adivina, desdeIA, limpiarPropio } from './propios.js';
 
 const FUERA = new Set(['maletin', 'letrero', 'vinilos', 'tira_led']), MODELOS = { cama: ['canape'], escritorio: ['cajoneras'], silla: ['brazos'], armario: ['empotrado'], lampara_techo: ['ventilador'], cortina: ['estor'], mesita: ['lisa'], lampara_mesa: ['metal'], flexo: ['led'], cesto: ['rejilla'], puff: ['pera'] };
-const lista = () => Object.entries(C).filter(([k]) => !FUERA.has(k)).map(([k, c]) => `${k} (${c.n}, ${c.w}x${c.d}x${c.h}${MODELOS[k] ? '; modelo opcional: ' + MODELOS[k].map(m => `"${m}" = ${NOMBRES[k][m]}`).join(', ') : ''})`).join('\n');
+const lista = () => Object.entries(C).filter(([k, c]) => !FUERA.has(k) && !c.oculto).map(([k, c]) => `${k} (${c.n}, ${c.w}x${c.d}x${c.h}${MODELOS[k] ? '; modelo opcional: ' + MODELOS[k].map(m => `"${m}" = ${NOMBRES[k][m]}`).join(', ') : ''})`).join('\n');
 
 // medido: la persona ya ha puesto sus medidas en la app; fotos: nombres de las que tiene hechas
 export function textoIA(sala, medido, fotos) {
@@ -33,18 +34,26 @@ REGLAS
 - "bisagra": el lado en que están las bisagras de la puerta, mirándola desde dentro. "color" es el que más se ve.
 - En "salientes" van los pilares (del suelo al techo) y las vigas (pegadas al techo; "alto" es lo que baja). "fondo" es lo que salen de la pared. No restan largo a la pared. Los muebles no pueden atravesarlos.
 - Si hay folios blancos pegados en la pared, son A4 (21 x 29,7 cm) para calcular la escala: úsalos y no los incluyas.
-- Pon solo lo que se vea en las fotos. No inventes ni añadas decoración. Si algo no está en la lista de tipos, usa el más parecido o déjalo fuera.
+- Pon solo lo que se vea en las fotos. No inventes ni añadas decoración. Si un mueble no está en la lista de tipos, no lo cambies por otro ni te lo saltes: ponlo con "tipo":"propio", como se explica más abajo.
 - Antes de contestar comprueba en dos fotos distintas en qué pared está cada cosa y que los muebles grandes no se pisan.
 - En "dudas" escribe hasta 5 medidas que convendría comprobar con el metro, en frases cortas.
 
 TIPOS DE MUEBLE (ancho x fondo x alto habituales)
 ${lista()}
 
+MUEBLES QUE NO ESTÁN EN LA LISTA (sofá, litera, tele, zapatero, nevera, piano...)
+Llevan "tipo":"propio", las medidas y la pared como los demás, y además:
+- "nombre": cómo se llama, en dos o tres palabras.
+- "forma": la que más se parece de estas: ${Object.entries(FORMAS).map(([k, f]) => `${k} (${f.n.toLowerCase()})`).join(', ')}.
+- "va": "suelo", "pared" si cuelga (con "altura") o "encima" si se apoya en otro mueble.
+- "hace", solo si cumple esa función: ${Object.keys(HACE).join(', ')}. Una litera hace de cama.
+- "piezas", solo si ninguna forma lo representa bien. ${FORMATO_PIEZAS}
+
 FORMATO: contesta solo con el JSON, completo, sin explicaciones. Este ejemplo es de otra habitación, no copies sus valores:
 {"sala":{"ancho_A":320,"ancho_B":400,"alto":250,"suelo":"parquet | baldosa | hormigon","color_suelo":"#c09a6b","color_paredes":"#ece8e0"},
 "huecos":[{"tipo":"puerta","pared":"A","izq":20,"ancho":80,"alto":203,"bisagra":"izq | der"},{"tipo":"ventana","pared":"C","izq":95,"ancho":130,"alto":125,"desde_suelo":95}],
 "salientes":[{"tipo":"pilar","pared":"B","izq":0,"ancho":30,"fondo":20},{"tipo":"viga","pared":"C","izq":0,"ancho":320,"fondo":20,"alto":20}],
-"muebles":[{"tipo":"cama","pared":"C","izq":0,"sep":0,"ancho":90,"fondo":198,"alto":50,"gira":0,"color":"#ffffff"},{"tipo":"cuadro","pared":"D","izq":120,"ancho":50,"fondo":3,"alto":70,"altura":115,"color":"#222222"}],
+"muebles":[{"tipo":"cama","pared":"C","izq":0,"sep":0,"ancho":90,"fondo":198,"alto":50,"gira":0,"color":"#ffffff"},{"tipo":"cuadro","pared":"D","izq":120,"ancho":50,"fondo":3,"alto":70,"altura":115,"color":"#222222"},{"tipo":"propio","nombre":"Zapatero","forma":"puertas","va":"suelo","pared":"B","izq":200,"sep":0,"ancho":70,"fondo":30,"alto":100,"color":"#e8e4da"}],
 "dudas":["Ancho de la pared B"]}`;
 }
 
@@ -56,6 +65,12 @@ export function sacarJSON(t) {
 }
 
 const N = v => { const n = typeof v === 'string' ? parseFloat(v.replace(',', '.')) : v; return Number.isFinite(n) ? n : null; }, lim = (v, a, b) => Math.max(a, Math.min(b, v)), arr = v => (Array.isArray(v) ? v : []).filter(q => q && typeof q === 'object').slice(0, 80);
+// Un mueble que no está en el catálogo: la forma que diga la IA o la que sugiera su nombre, y sus piezas si vienen bien
+function propioDe(o, t) {
+  const suelto = /^propio/.test(t) ? '' : t.replaceAll('_', ' '), nombre = String(typeof o.nombre === 'string' && o.nombre.trim() || suelto || 'Mueble propio').trim().slice(0, 60), forma = Object.hasOwn(FORMAS, String(o.forma)) ? o.forma : adivina(nombre), va = Object.hasOwn(VA, String(o.va)) ? o.va : N(o.altura) > 20 ? 'pared' : 'suelo', f = FORMAS[forma];
+  let r = limpiarPropio({ forma, hace: o.hace ?? f.hace }); if (Array.isArray(o.piezas) && o.piezas.length) try { r = { ...desdeIA(o, { w: f.w, d: f.d, h: f.h }), ...r }; } catch { /* sin piezas buenas se queda la forma */ }
+  return { tipo: VA[va], color: f.col[0], color2: f.col[1] ?? f.col[0], w: f.w, d: f.d, h: f.h, ...r, nombre: nombre[0].toUpperCase() + nombre.slice(1), bloqueado: true };
+}
 // Devuelve { diseno, dudas, notas }. El diseño todavía tiene que pasar por sanear()
 export function montarIA(x, sala, medido) {
   if (!x || typeof x.sala !== 'object' || !x.sala || !Array.isArray(x.muebles)) throw Error('a la respuesta le faltan la sala o los muebles; pídele a la IA que siga el formato');
@@ -67,10 +82,11 @@ export function montarIA(x, sala, medido) {
   const H = arr(x.huecos).flatMap(o => { const w = cual(o.pared); if (!w) return []; const puerta = o.tipo === 'puerta', al = lim(N(o.alto) ?? (puerta ? 203 : 120), 30, S.alto - 5); return [{ tipo: puerta ? 'puerta' : 'ventana', pared: w.i, ...tramo(o, w, puerta ? 80 : 120), alto: Math.round(al), alfeizar: puerta ? 0 : Math.round(lim(N(o.desde_suelo) ?? 95, 0, S.alto - 5 - al)), persiana: 0, bisagra: o.bisagra === 'der' ? 'der' : 'izq' }]; });
   if (H.length || !medido) S.huecos = H; if (!H.some(o => o.tipo === 'puerta')) notas.push('No ha encontrado la puerta: añádela en "Mi habitación".');
   S.salientes = arr(x.salientes).flatMap(o => { const w = cual(o.pared); if (!w) return []; const viga = o.tipo === 'viga', al = viga ? lim(N(o.alto) ?? 20, 5, 80) : S.alto; return [{ pared: w.i, ...tramo(o, w, 30), fondo: Math.round(lim(N(o.fondo) ?? 15, 2, 100)), alto: al, y: viga ? S.alto - al : 0 }]; });
-  const e = { version: 1, sala: S, muebles: [] }, fuera = [], XZ = puntos(S), maxX = Math.max(...XZ.map(p => p[0])), maxZ = Math.max(...XZ.map(p => p[1]));
+  const e = { version: 1, sala: S, muebles: [] }, suyos = [], XZ = puntos(S), maxX = Math.max(...XZ.map(p => p[0])), maxZ = Math.max(...XZ.map(p => p[1]));
   for (const o of arr(x.muebles)) {
-    const t = String(o.tipo ?? '').trim().toLowerCase(), w = cual(o.pared) ?? P[0]; if (!Object.hasOwn(C, t)) { if (t) fuera.push(t.slice(0, 30)); continue; }
-    const c = C[t], m = nuevo(t), k = (v, d, a, b) => Math.round(lim(N(v) ?? d, a, b)); m.w = k(o.ancho, m.w, 3, Math.min(600, w.L)); m.d = k(o.fondo, m.d, 1, 400); m.h = c.plano ? m.h : k(o.alto, m.h, 2, S.alto); if (typeof o.color === 'string') m.color = o.color; if (MODELOS[t]?.includes(o.modelo)) m.modelo = o.modelo; if (m.modelo === 'empotrado') m.d = Math.min(m.d, 8); /* el fondo queda dentro del muro */
+    const t = String(o.tipo ?? '').trim().toLowerCase(), w = cual(o.pared) ?? P[0]; if (!t && !o.nombre) continue;
+    const mio = !Object.hasOwn(C, t) || C[t].oculto, q = mio ? propioDe(o, t) : null, tipo = mio ? q.tipo : t; if (mio) suyos.push(q.nombre);
+    const c = C[tipo], m = nuevo(tipo, q ?? {}), k = (v, d, a, b) => Math.round(lim(N(v) ?? d, a, b)); m.w = k(o.ancho, m.w, 3, Math.min(600, w.L)); m.d = k(o.fondo, m.d, 1, 400); m.h = c.plano ? m.h : k(o.alto, m.h, 2, S.alto); if (typeof o.color === 'string' && !m.piezas) m.color = o.color; if (MODELOS[t]?.includes(o.modelo)) m.modelo = o.modelo; if (m.modelo === 'empotrado') m.d = Math.min(m.d, 8); /* el fondo queda dentro del muro */
     const g = c.pared ? 0 : N(o.gira) ?? 0, r = g * Math.PI / 180, medioA = Math.abs(Math.cos(r)) * m.w / 2 + Math.abs(Math.sin(r)) * m.d / 2, medioF = Math.abs(Math.sin(r)) * m.w / 2 + Math.abs(Math.cos(r)) * m.d / 2;
     const a = lim((N(o.izq) ?? w.L / 2 - m.w / 2) + m.w / 2, Math.min(medioA, w.L / 2), Math.max(w.L - medioA, w.L / 2)), f = Math.max(0, N(o.sep) ?? 0) + medioF; let X = w.a[0] + w.dx * a + w.nx * f, Z = w.a[1] + w.dz * a + w.nz * f;
     m.rot = ((w.rot * 180 / Math.PI + g) % 360 + 360) % 360; const rr = m.rot * Math.PI / 180, ex = Math.abs(Math.cos(rr)) * m.w / 2 + Math.abs(Math.sin(rr)) * m.d / 2, ez = Math.abs(Math.sin(rr)) * m.w / 2 + Math.abs(Math.cos(rr)) * m.d / 2;
@@ -78,6 +94,6 @@ export function montarIA(x, sala, medido) {
     m.x = Math.round(X * 10) / 10; m.z = Math.round(Z * 10) / 10; if (c.pared) { m.y = k(o.altura, m.y, 0, Math.max(0, S.alto - m.h)); aPared(e, m, w.a[0] + w.dx * a, w.a[1] + w.dz * a); } else if (c.techo) m.y = S.alto - m.h;
     e.muebles.push(m);
   }
-  e.muebles.forEach(m => apoyar(e, m)); if (fuera.length) notas.push('No existen en la app y se han quedado fuera: ' + [...new Set(fuera)].join(', ') + '.');
+  e.muebles.forEach(m => apoyar(e, m)); if (suyos.length) notas.push(`No están en el catálogo y los he puesto como muebles tuyos: ${[...new Set(suyos)].join(', ')}. Si alguno no se parece, selecciónalo y pulsa "Cambiar forma".`);
   return { diseno: e, notas, dudas: (Array.isArray(x.dudas) ? x.dudas : []).filter(d => typeof d === 'string').slice(0, 5).map(d => d.slice(0, 160)) };
 }

@@ -12,12 +12,18 @@ import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
 import { construirSala, paredes, puntos, dentro } from './sala.js';
 import { Paseo } from './paseo.js';
 import { construirMueble, colocar, CATALOGO, esquinas } from './muebles.js';
+import { contraPared, papel } from './propios.js';
 
 export function solDe(sala, momento) { // orientacion = rumbo (grados) hacia el que mira la pared A por fuera
   const [az, elev] = momento === 'atardecer' ? [262, 9] : [sala.horaSol === 'manana' ? 115 : 205, 38], r = (az - (sala.orientacion ?? 0)) * Math.PI / 180, e = elev * Math.PI / 180;
   return { x: Math.sin(r) * Math.cos(e), y: Math.sin(e), z: -Math.cos(r) * Math.cos(e), elev };
 }
-export const CON_FRENTE = new Set(['cama', 'escritorio', 'silla', 'armario', 'comoda', 'estanteria', 'mesita', 'butaca']);
+export const CON_FRENTE = new Set(['cama', 'escritorio', 'silla', 'armario', 'comoda', 'estanteria', 'mesita', 'butaca', 'propio']);
+// Imagen de un mueble suelto, para verlo antes de ponerlo. Tiene su propio dibujante: el de la habitación no se toca
+let foto; export function retrato(o) {
+  if (!foto) { const r = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true }); r.setSize(520, 340, false); r.toneMapping = THREE.AgXToneMapping; const s = new THREE.Scene(), luz = new THREE.DirectionalLight('#fff', 2.2); s.environmentIntensity = .6; luz.position.set(2, 4, 3); s.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), .04).texture; s.add(luz); foto = { r, s, cam: new THREE.PerspectiveCamera(28, 520 / 340, .01, 200) }; }
+  const { r, s, cam } = foto, g = construirMueble({ ...o, x: 0, y: 0, z: 0, rot: 0 }), R = Math.hypot(o.w, o.h, o.d) / 200, k = R / Math.sin(14 * Math.PI / 180) * 1.02; s.add(g); cam.position.set(.52 * k, o.h / 200 + .34 * k, .78 * k); cam.lookAt(0, o.h / 200, 0); r.render(s, cam); const u = r.domElement.toDataURL(); s.remove(g); g.traverse(m => m.geometry?.dispose()); return u;
+}
 export class Vista {
   constructor(lienzo, alCambiar) {
     this.lienzo = lienzo; this.alCambiar = alCambiar;
@@ -107,7 +113,7 @@ const arrimado = (e, o) => paredes(e.sala).map(w => { const n = (o.x - w.a[0]) *
 const contra = (o, w, t, largo, fondo) => { const u = Math.max(Math.min(largo / 2, w.L / 2), Math.min(w.L - Math.min(largo / 2, w.L / 2), t)), n = fondo / 2 + 2; o.x = Math.round((w.a[0] + w.dx * u + w.nx * n) * 10) / 10; o.z = Math.round((w.a[1] + w.dz * u + w.nz * n) * 10) / 10; };
 // Al soltar un mueble junto a una pared se pone de espaldas a ella. La cama y la mesa pueden ir de lado: solo se giran si la miran
 export function deEspaldas(e, o) {
-  if (!/^(armario|comoda|estanteria|cama|escritorio|mesita)$/.test(o.tipo)) return; const P = arrimado(e, o); if (!P.length || P.some(q => q.cara > .9)) return; const q = P.find(q => q.cara < -.7) ?? (/^(armario|comoda|estanteria)$/.test(o.tipo) ? P[0] : null); if (!q) return;
+  if (!/^(armario|comoda|estanteria|cama|escritorio|mesita)$/.test(o.tipo) && !contraPared(o)) return; const P = arrimado(e, o); if (!P.length || P.some(q => q.cara > .9)) return; const q = P.find(q => q.cara < -.7) ?? (/^(armario|comoda|estanteria)$/.test(o.tipo) || contraPared(o) && !/^(cama|escritorio)$/.test(papel(o)) ? P[0] : null); if (!q) return;
   conLoDeEncima(e, o, () => { o.rot = q.w.rot * 180 / Math.PI; contra(o, q.w, q.t, o.w, o.d); });
 }
 // Girar sin despegarse de la pared
