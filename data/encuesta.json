@@ -116,6 +116,11 @@
                 "japandi": 1,
                 "mediterraneo": 1
               }
+            },
+            {
+              "id": "sin",
+              "texto": "No quiero escritorio en esta habitación",
+              "pesos": {}
             }
           ]
         },
@@ -177,7 +182,7 @@
         {
           "id": "compania",
           "texto": "¿Quién más usa la habitación?",
-          "ayuda": "Cambia el tamaño de la cama, los asientos y el paso a cada lado.",
+          "ayuda": "Cambia las camas y el paso a cada lado.",
           "tipo": "una",
           "opciones": [
             {
@@ -200,7 +205,12 @@
             },
             {
               "id": "compartida",
-              "texto": "La comparto con otra persona",
+              "texto": "La comparto: una cama para dos",
+              "pesos": {}
+            },
+            {
+              "id": "dos_camas",
+              "texto": "La comparto: dos camas",
               "pesos": {}
             }
           ]
