@@ -1,6 +1,6 @@
 import { Vista, retrato, solDe, apoyar, aPared, colocarEn, girarEn, meter, CON_FRENTE } from './escena.js';
 import { CATALOGO as C, CATEGORIAS, nuevo, pintar, esquinas } from './muebles.js';
-import { h, pon, renovar, decir, arreglado, campo, eligeC, cuantos, planoSala } from './interfaz.js';
+import { h, pon, renovar, decir, arreglado, campo, eligeC, cuantos, planoSala, abrirIA } from './interfaz.js';
 import { paredes, puntos, SUELOS } from './sala.js';
 import { NOMBRES } from './modelos.js';
 import { FORMAS, VA, HACE, forma, limpiarPropio, desdeIA, textoMueble } from './propios.js';
@@ -83,7 +83,7 @@ function pintaMio(I) {
     eligeC('Hace de', mio.hace, { '': 'Nada en especial', ...HACE }, v => S('hace', v)), h('p', { className: 'nota' }, 'Así las propuestas no te ponen otro igual.'),
     h('div', { className: 'fila acc' }, h('button', { className: 'pri', onclick: ponerMio }, mio.id ? 'Guardar cambios' : 'Añadir'), h('button', { onclick: () => { const id = mio.id; mio = null; vista.marcar(e.muebles.some(m => m.id === id) ? id : null); pintaInsp(); } }, 'Cancelar')),
     h('details', { open: !!mio.mal }, h('summary', {}, 'Que se parezca más, con una foto'), h('p', { className: 'peq' }, 'Sirve cualquier IA que acepte fotos: ChatGPT, Claude, Gemini... La foto se la das tú a esa IA; esta app no la recibe.'),
-      h('ol', { className: 'peq pasosMio' }, h('li', {}, 'Pon arriba el nombre y las medidas.'), h('li', {}, 'Copia este texto y pégalo en tu IA junto con la foto.', h('textarea', { className: 'textoIA', id: 'textoMio', readOnly: true, rows: 3, value: texto, 'aria-label': 'Texto para la IA' }), h('div', { className: 'fila' }, h('button', { onclick: copiar }, 'Copiar texto'))),
+      h('ol', { className: 'peq pasosMio' }, h('li', {}, 'Pon arriba el nombre y las medidas.'), h('li', {}, 'Dale a tu IA este texto y la foto.', abrirIA(texto), h('textarea', { className: 'textoIA', id: 'textoMio', readOnly: true, rows: 3, value: texto, 'aria-label': 'Texto para la IA' }), h('div', { className: 'fila' }, h('button', { onclick: copiar }, 'Copiar texto'))),
         h('li', {}, 'Pega aquí lo que te conteste.', h('textarea', { className: 'textoIA', id: 'respuestaMio', rows: 3, value: mio.respuesta ?? '', 'aria-label': 'Respuesta de la IA', 'aria-describedby': 'malMio', onchange: ev => { mio.respuesta = ev.target.value; } }), h('p', { className: 'mal vivo', id: 'malMio', role: 'alert' }, mio.mal ?? ''), h('div', { className: 'fila' }, h('button', { onclick: ver }, 'Ver cómo queda'))))));
   try { $('#muestra').src = retrato({ ...mio, tipo: VA[mio.va] }); } catch (x) { console.error(x); $('#muestra').hidden = true; }
 }

@@ -53,6 +53,11 @@ export function campo(t, v, f, { vacio, pista = '', limite = '', ...x } = {}) {
 }
 export const eligeC = (t, v, ops, f) => h('label', { className: 'campo' }, t, h('select', { onchange: ev => f(ev.target.value) }, Object.entries(ops).map(([k, n]) => h('option', { value: k, selected: String(v) === k }, n))));
 
+// ---------- llevar un texto a la IA de cada uno
+// ChatGPT admite el texto en el enlace y lo deja escrito sin enviarlo (con ?q= lo enviaría sin las fotos). Siempre se copia también, por si se abre su aplicación o el texto no llega
+const IAS = { ChatGPT: t => { const q = encodeURIComponent(t); return 'https://chatgpt.com/' + (q.length < 15000 ? '?prompt=' + q : ''); }, Claude: () => 'https://claude.ai/new' };
+export const abrirIA = (texto, foto = 'la foto') => [h('div', { className: 'fila' }, Object.entries(IAS).map(([n, f]) => h('a', { className: 'enlaceIA', href: f(texto), target: '_blank', rel: 'noopener noreferrer', 'aria-label': `Abrir en ${n}, en otra pestaña`, onclick: () => { navigator.clipboard?.writeText(texto).then(() => decir('Texto copiado'), () => decir('No se ha podido copiar el texto. Usa «Copiar texto»')); } }, 'Abrir en ' + n))), h('p', { className: 'sua peq' }, `En ChatGPT el texto sale ya escrito. En Claude, pégalo: se copia al pulsar. Añade ${foto} antes de enviar.`)];
+
 // ---------- plano de la sala con las letras de las paredes. Solo números de la sala: nada de texto de nadie
 export function planoSala(s) {
   const k = 210 / Math.max(s.ancho, s.fondo), m = 46, X = v => (v * k + m).toFixed(1), Z = v => (v * k + m).toFixed(1), W = paredes(s), en = (w, t, n = 0) => [X(w.a[0] + w.dx * t + w.nx * n), Z(w.a[1] + w.dz * t + w.nz * n)], raya = (a, b, c, g, x = '') => `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${c}" stroke-width="${g}" ${x}/>`;

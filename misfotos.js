@@ -1,6 +1,7 @@
 // Versión web: guía para fotografiar la habitación y un hueco por foto. Se guardan en el navegador (IndexedDB) y no se envían a ningún sitio.
 import { paredes, puntos, dentro } from './sala.js';
 import { textoIA, sacarJSON, montarIA } from './iacuarto.js';
+import { abrirIA } from './interfaz.js';
 
 const LADO = 1600; let bd;
 const abrirBD = () => bd ??= new Promise((si, no) => { const r = indexedDB.open('h3d-fotos', 1); r.onupgradeneeded = () => r.result.createObjectStore('f'); r.onsuccess = () => si(r.result); r.onerror = () => { bd = null; no(r.error); }; });
@@ -71,7 +72,7 @@ export class MisFotos {
       h('ol', { className: 'pasos' },
         h('li', {}, h('b', {}, medido ? 'Tus medidas ya están puestas.' : 'Pon tus medidas.'), medido ? ' Irán en el texto.' : ' Puedes saltártelo, pero sin medidas la IA calcula a ojo y se equivoca más.', medido ? '' : h('div', { className: 'fila' }, h('button', { onclick: () => { location.hash = 'sala'; } }, 'Poner mis medidas'))),
         h('li', {}, h('b', {}, 'Guarda las fotos con su nombre escrito.'), ' Así la IA sabe qué pared es cada una.', h('div', { className: 'fila' }, h('button', { disabled: !hay.length, onclick: () => this.sacar(hay, F).catch(x => x.name !== 'AbortError' && decir('No se ha podido: ' + x.message)) }, hay.length ? hay.length > 1 ? `Guardar mis ${hay.length} fotos` : 'Guardar mi foto' : 'Sube antes alguna foto'))),
-        h('li', {}, h('b', {}, 'Copia este texto'), ' y pégalo en un chat nuevo de tu IA, junto con todas las fotos.', T, h('div', { className: 'fila' }, h('button', { className: 'pri', onclick: copiar }, 'Copiar texto'))),
+        h('li', {}, h('b', {}, 'Dale a tu IA este texto y todas las fotos.'), ' En un chat nuevo.', abrirIA(texto, 'todas las fotos'), T, h('div', { className: 'fila' }, h('button', { onclick: copiar }, 'Copiar texto'))),
         h('li', {}, h('b', {}, 'Pega aquí lo que te conteste.'), ' Se crea un diseño nuevo; el que tienes abierto no se toca.', R, E, h('div', { className: 'fila' }, h('button', { className: 'pri', onclick: montar }, 'Montar mi habitación'))))];
   }
   async rotular(b, t) { const im = await createImageBitmap(b), c = document.createElement('canvas'), a = Math.round(Math.max(im.width, im.height) * .045); c.width = im.width; c.height = im.height + a; const x = c.getContext('2d'); x.fillStyle = '#000'; x.fillRect(0, 0, c.width, a); x.fillStyle = '#fff'; x.font = `${Math.round(a * .62)}px sans-serif`; x.textBaseline = 'middle'; x.fillText(t, a * .4, a / 2); x.drawImage(im, 0, a); im.close(); return new Promise((si, no) => c.toBlob(r => r ? si(r) : no(Error('no se ha podido preparar la foto')), 'image/jpeg', .85)); }
