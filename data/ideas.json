@@ -1883,6 +1883,1480 @@
    ],
    "visto": "2026-12-23",
    "color": "#c39a68"
+  },
+  {
+   "nombre": "GLOSTAD sofá 2 plazas gris oscuro",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 119,
+   "ancho": 121,
+   "fondo": 78,
+   "alto": 68,
+   "url": "https://www.ikea.com/es/es/p/glostad-sofa-2-plazas-knisa-gris-oscuro-50489012/",
+   "estilos": [
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "industrial"
+   ],
+   "visto": "2026-12-29",
+   "color": "#55585b",
+   "grupo": "Sofás",
+   "forma": "sofa",
+   "color2": "#606366"
+  },
+  {
+   "nombre": "KLIPPAN sofá 2 plazas gris",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 279,
+   "ancho": 180,
+   "fondo": 88,
+   "alto": 66,
+   "url": "https://www.ikea.com/es/es/p/klippan-sofa-2-plazas-vissle-gris-s79010614/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#8d9092",
+   "grupo": "Sofás",
+   "forma": "sofa",
+   "color2": "#989b9d"
+  },
+  {
+   "nombre": "EKTORP sofá 2 plazas beige claro",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 359,
+   "ancho": 179,
+   "fondo": 88,
+   "alto": 88,
+   "url": "https://www.ikea.com/es/es/p/ektorp-sofa-2-plazas-kilanda-beige-claro-s49509025/",
+   "estilos": [
+    "nordico",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-29",
+   "color": "#d8cfbf",
+   "grupo": "Sofás",
+   "forma": "sofa",
+   "color2": "#e0d8ca"
+  },
+  {
+   "nombre": "KIVIK sofá 2 plazas beis/gris",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 329,
+   "ancho": 190,
+   "fondo": 95,
+   "alto": 83,
+   "url": "https://www.ikea.com/es/es/p/kivik-sofa-2-plazas-tibbleby-beis-gris-s09440599/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#b3aa9c",
+   "grupo": "Sofás",
+   "forma": "sofa",
+   "color2": "#bdb5a8"
+  },
+  {
+   "nombre": "MYDAL litera blanca (colchones 90x200)",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 279,
+   "ancho": 97,
+   "fondo": 206,
+   "alto": 157,
+   "url": "https://www.ikea.com/es/es/p/mydal-estructura-litera-blanco-20467629/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Literas",
+   "forma": "litera",
+   "color2": "#e4e0d6",
+   "hace": "cama"
+  },
+  {
+   "nombre": "TUFFING litera gris oscuro (colchones 90x200)",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 139,
+   "ancho": 97,
+   "fondo": 207,
+   "alto": 131,
+   "url": "https://www.ikea.com/es/es/p/tuffing-estructura-litera-gris-oscuro-00239233/",
+   "estilos": [
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "industrial"
+   ],
+   "visto": "2026-12-29",
+   "color": "#4a4d50",
+   "grupo": "Literas",
+   "forma": "litera",
+   "color2": "#e4e0d6",
+   "hace": "cama"
+  },
+  {
+   "nombre": "BESTÅ mueble de tele blanco 180x42",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 135,
+   "ancho": 180,
+   "fondo": 42,
+   "alto": 38,
+   "url": "https://www.ikea.com/es/es/p/besta-mueble-tv-blanco-lappviken-blanco-s89330691/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Muebles de tele",
+   "forma": "puertas",
+   "color2": "#f1efea"
+  },
+  {
+   "nombre": "BRIMNES mueble de tele blanco 180x41",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 129,
+   "ancho": 180,
+   "fondo": 41,
+   "alto": 53,
+   "url": "https://www.ikea.com/es/es/p/brimnes-mueble-tv-blanco-50409874/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Muebles de tele",
+   "forma": "cajones",
+   "color2": "#4a4d50"
+  },
+  {
+   "nombre": "LACK mueble de tele blanco 90x36",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 16.99,
+   "ancho": 90,
+   "fondo": 36,
+   "alto": 45,
+   "url": "https://www.ikea.com/es/es/p/lack-mueble-tv-blanco-00625521/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Muebles de tele",
+   "forma": "mesa",
+   "color2": "#f1efea"
+  },
+  {
+   "nombre": "RÅDMANSÖ mueble de tele efecto nogal 176x48",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 199,
+   "ancho": 176,
+   "fondo": 48,
+   "alto": 66,
+   "url": "https://www.ikea.com/es/es/p/radmanso-mueble-tv-marron-efecto-nogal-40597818/",
+   "estilos": [
+    "mid_century",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#7a5138",
+   "grupo": "Muebles de tele",
+   "forma": "puertas",
+   "color2": "#2b2522"
+  },
+  {
+   "nombre": "BISSA zapatero 3 compartimentos blanco",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 49.99,
+   "ancho": 49,
+   "fondo": 28,
+   "alto": 135,
+   "url": "https://www.ikea.com/es/es/p/bissa-zapatero-con-3-compartimentos-blanco-10530259/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Zapateros",
+   "forma": "cajones",
+   "color2": "#f1efea"
+  },
+  {
+   "nombre": "TRONES zapatero de pared blanco, 2 unidades (medida de una)",
+   "tienda": "IKEA",
+   "tipo": "propio_pared",
+   "precio": 24.99,
+   "ancho": 52,
+   "fondo": 18,
+   "alto": 39,
+   "url": "https://www.ikea.com/es/es/p/trones-zapatero-almacenaje-blanco-00397307/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Zapateros",
+   "forma": "cajones",
+   "color2": "#f1efea"
+  },
+  {
+   "nombre": "STÄLL zapatero 4 compartimentos blanco",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 79.99,
+   "ancho": 96,
+   "fondo": 17,
+   "alto": 90,
+   "url": "https://www.ikea.com/es/es/p/stall-zapatero-con-4-compartimentos-blanco-60530266/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Zapateros",
+   "forma": "puertas",
+   "color2": "#4a4d50"
+  },
+  {
+   "nombre": "VIHALS aparador blanco 140x37",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 149,
+   "ancho": 140,
+   "fondo": 37,
+   "alto": 75,
+   "url": "https://www.ikea.com/es/es/p/vihals-aparador-blanco-30491718/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Aparadores",
+   "forma": "puertas",
+   "color2": "#f1efea"
+  },
+  {
+   "nombre": "BESTÅ mueble de salón blanco 120x42",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 120,
+   "ancho": 120,
+   "fondo": 42,
+   "alto": 74,
+   "url": "https://www.ikea.com/es/es/p/besta-mueble-salon-blanco-lappviken-stubbarp-blanco-s89209826/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Aparadores",
+   "forma": "puertas",
+   "color2": "#f1efea"
+  },
+  {
+   "nombre": "LACK mesa de centro blanca 90x55",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 19.99,
+   "ancho": 90,
+   "fondo": 55,
+   "alto": 45,
+   "url": "https://www.ikea.com/es/es/p/lack-mesa-centro-blanco-90449905/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Mesas de centro",
+   "forma": "mesa",
+   "color2": "#f1efea"
+  },
+  {
+   "nombre": "VITTSJÖ mesa de centro redonda de vidrio 75",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 49.99,
+   "ancho": 75,
+   "fondo": 75,
+   "alto": 45,
+   "url": "https://www.ikea.com/es/es/p/vittsjo-mesa-centro-beige-claro-vidrio-30604348/",
+   "estilos": [
+    "nordico",
+    "industrial"
+   ],
+   "visto": "2026-12-29",
+   "color": "#cfdad8",
+   "grupo": "Mesas de centro",
+   "forma": "redondo",
+   "color2": "#d8cfbf",
+   "piezas": [
+    {
+     "f": "cilindro",
+     "x": 0,
+     "y": 0.97,
+     "z": 0,
+     "w": 1,
+     "h": 0.03,
+     "d": 1,
+     "c": 1,
+     "m": "vidrio"
+    },
+    {
+     "f": "cilindro",
+     "x": 0.14,
+     "y": 0,
+     "z": 0.14,
+     "w": 0.03,
+     "h": 0.97,
+     "d": 0.03,
+     "c": 2,
+     "m": "metal"
+    },
+    {
+     "f": "cilindro",
+     "x": 0.14,
+     "y": 0,
+     "z": 0.83,
+     "w": 0.03,
+     "h": 0.97,
+     "d": 0.03,
+     "c": 2,
+     "m": "metal"
+    },
+    {
+     "f": "cilindro",
+     "x": 0.83,
+     "y": 0,
+     "z": 0.14,
+     "w": 0.03,
+     "h": 0.97,
+     "d": 0.03,
+     "c": 2,
+     "m": "metal"
+    },
+    {
+     "f": "cilindro",
+     "x": 0.83,
+     "y": 0,
+     "z": 0.83,
+     "w": 0.03,
+     "h": 0.97,
+     "d": 0.03,
+     "c": 2,
+     "m": "metal"
+    },
+    {
+     "f": "cilindro",
+     "x": 0.13,
+     "y": 0.3,
+     "z": 0.13,
+     "w": 0.74,
+     "h": 0.03,
+     "d": 0.74,
+     "c": 1,
+     "m": "vidrio"
+    }
+   ]
+  },
+  {
+   "nombre": "LACK mesa auxiliar roble claro 55x55",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 14.99,
+   "ancho": 55,
+   "fondo": 55,
+   "alto": 45,
+   "url": "https://www.ikea.com/es/es/p/lack-mesa-auxiliar-efecto-roble-tinte-blanco-70319028/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#d9b98a",
+   "grupo": "Mesas de centro",
+   "forma": "mesa",
+   "color2": "#d9b98a"
+  },
+  {
+   "nombre": "VIHALS mesa de comedor blanca 125x74",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 59,
+   "ancho": 125,
+   "fondo": 74,
+   "alto": 75,
+   "url": "https://www.ikea.com/es/es/p/vihals-mesa-blanco-blanco-s39578509/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Mesas de comedor",
+   "forma": "mesa",
+   "color2": "#f1efea"
+  },
+  {
+   "nombre": "PINNTORP mesa de comedor de pino 125x75",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 99.99,
+   "ancho": 125,
+   "fondo": 75,
+   "alto": 75,
+   "url": "https://www.ikea.com/es/es/p/pinntorp-mesa-tinte-marron-claro-tinte-blanco-pino-30529467/",
+   "estilos": [
+    "nordico",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-29",
+   "color": "#c08a55",
+   "grupo": "Mesas de comedor",
+   "forma": "mesa",
+   "color2": "#f1efea"
+  },
+  {
+   "nombre": "LISABO mesa de comedor de fresno 140x78",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 139,
+   "ancho": 140,
+   "fondo": 78,
+   "alto": 74,
+   "url": "https://www.ikea.com/es/es/p/lisabo-mesa-chapa-fresno-70294339/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#d9b98a",
+   "grupo": "Mesas de comedor",
+   "forma": "mesa",
+   "color2": "#d9b98a"
+  },
+  {
+   "nombre": "MALM tocador blanco 120x41",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 79.99,
+   "ancho": 120,
+   "fondo": 41,
+   "alto": 78,
+   "url": "https://www.ikea.com/es/es/p/malm-tocador-blanco-10203610/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Tocadores",
+   "forma": "mesa",
+   "color2": "#f1efea"
+  },
+  {
+   "nombre": "BRIMNES tocador blanco 70x42",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 79.99,
+   "ancho": 70,
+   "fondo": 42,
+   "alto": 77,
+   "url": "https://www.ikea.com/es/es/p/brimnes-tocador-blanco-70290459/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Tocadores",
+   "forma": "mesa",
+   "color2": "#f1efea"
+  },
+  {
+   "nombre": "MARIUS taburete blanco",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 5.99,
+   "ancho": 40,
+   "fondo": 40,
+   "alto": 45,
+   "url": "https://www.ikea.com/es/es/p/marius-taburete-blanco-90184047/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Taburetes",
+   "forma": "redondo",
+   "color2": "#f1efea",
+   "piezas": [
+    {
+     "f": "cilindro",
+     "x": 0.1,
+     "y": 0.93,
+     "z": 0.1,
+     "w": 0.8,
+     "h": 0.07,
+     "d": 0.8,
+     "c": 1,
+     "m": "plastico"
+    },
+    {
+     "f": "cilindro",
+     "x": 0.17,
+     "y": 0,
+     "z": 0.17,
+     "w": 0.06,
+     "h": 0.93,
+     "d": 0.06,
+     "c": 2,
+     "m": "metal"
+    },
+    {
+     "f": "cilindro",
+     "x": 0.17,
+     "y": 0,
+     "z": 0.77,
+     "w": 0.06,
+     "h": 0.93,
+     "d": 0.06,
+     "c": 2,
+     "m": "metal"
+    },
+    {
+     "f": "cilindro",
+     "x": 0.77,
+     "y": 0,
+     "z": 0.17,
+     "w": 0.06,
+     "h": 0.93,
+     "d": 0.06,
+     "c": 2,
+     "m": "metal"
+    },
+    {
+     "f": "cilindro",
+     "x": 0.77,
+     "y": 0,
+     "z": 0.77,
+     "w": 0.06,
+     "h": 0.93,
+     "d": 0.06,
+     "c": 2,
+     "m": "metal"
+    }
+   ]
+  },
+  {
+   "nombre": "PERJOHAN taburete con almacenaje de pino",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 29.99,
+   "ancho": 49,
+   "fondo": 28,
+   "alto": 45,
+   "url": "https://www.ikea.com/es/es/p/perjohan-taburete-con-almacenaje-pino-80485338/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#d9b98a",
+   "grupo": "Taburetes",
+   "forma": "caja"
+  },
+  {
+   "nombre": "RÅSKOG carrito blanco 35x45",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 34.99,
+   "ancho": 35,
+   "fondo": 45,
+   "alto": 77,
+   "url": "https://www.ikea.com/es/es/p/raskog-carrito-blanco-30586783/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Carritos",
+   "forma": "baldas",
+   "color2": "#f1efea",
+   "piezas": [
+    {
+     "f": "caja",
+     "x": 0,
+     "y": 0.05,
+     "z": 0,
+     "w": 0.05,
+     "h": 0.95,
+     "d": 0.05,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0,
+     "y": 0.05,
+     "z": 0.95,
+     "w": 0.05,
+     "h": 0.95,
+     "d": 0.05,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.95,
+     "y": 0.05,
+     "z": 0,
+     "w": 0.05,
+     "h": 0.95,
+     "d": 0.05,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.95,
+     "y": 0.05,
+     "z": 0.95,
+     "w": 0.05,
+     "h": 0.95,
+     "d": 0.05,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.1,
+     "z": 0.03,
+     "w": 0.94,
+     "h": 0.015,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.1,
+     "z": 0.03,
+     "w": 0.94,
+     "h": 0.09,
+     "d": 0.02,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.1,
+     "z": 0.95,
+     "w": 0.94,
+     "h": 0.09,
+     "d": 0.02,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.1,
+     "z": 0.03,
+     "w": 0.02,
+     "h": 0.09,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.95,
+     "y": 0.1,
+     "z": 0.03,
+     "w": 0.02,
+     "h": 0.09,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.45,
+     "z": 0.03,
+     "w": 0.94,
+     "h": 0.015,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.45,
+     "z": 0.03,
+     "w": 0.94,
+     "h": 0.09,
+     "d": 0.02,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.45,
+     "z": 0.95,
+     "w": 0.94,
+     "h": 0.09,
+     "d": 0.02,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.45,
+     "z": 0.03,
+     "w": 0.02,
+     "h": 0.09,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.95,
+     "y": 0.45,
+     "z": 0.03,
+     "w": 0.02,
+     "h": 0.09,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.8,
+     "z": 0.03,
+     "w": 0.94,
+     "h": 0.015,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.8,
+     "z": 0.03,
+     "w": 0.94,
+     "h": 0.09,
+     "d": 0.02,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.8,
+     "z": 0.95,
+     "w": 0.94,
+     "h": 0.09,
+     "d": 0.02,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.8,
+     "z": 0.03,
+     "w": 0.02,
+     "h": 0.09,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.95,
+     "y": 0.8,
+     "z": 0.03,
+     "w": 0.02,
+     "h": 0.09,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "cilindro",
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "w": 0.09,
+     "h": 0.05,
+     "d": 0.09,
+     "c": "#2a2a28",
+     "m": "plastico"
+    },
+    {
+     "f": "cilindro",
+     "x": 0,
+     "y": 0,
+     "z": 0.91,
+     "w": 0.09,
+     "h": 0.05,
+     "d": 0.09,
+     "c": "#2a2a28",
+     "m": "plastico"
+    },
+    {
+     "f": "cilindro",
+     "x": 0.91,
+     "y": 0,
+     "z": 0,
+     "w": 0.09,
+     "h": 0.05,
+     "d": 0.09,
+     "c": "#2a2a28",
+     "m": "plastico"
+    },
+    {
+     "f": "cilindro",
+     "x": 0.91,
+     "y": 0,
+     "z": 0.91,
+     "w": 0.09,
+     "h": 0.05,
+     "d": 0.09,
+     "c": "#2a2a28",
+     "m": "plastico"
+    }
+   ]
+  },
+  {
+   "nombre": "NISSAFORS carrito blanco 50x30",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 24.99,
+   "ancho": 51,
+   "fondo": 30,
+   "alto": 83,
+   "url": "https://www.ikea.com/es/es/p/nissafors-carrito-blanco-40465733/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Carritos",
+   "forma": "baldas",
+   "color2": "#f1efea",
+   "piezas": [
+    {
+     "f": "caja",
+     "x": 0,
+     "y": 0.05,
+     "z": 0,
+     "w": 0.05,
+     "h": 0.95,
+     "d": 0.05,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0,
+     "y": 0.05,
+     "z": 0.95,
+     "w": 0.05,
+     "h": 0.95,
+     "d": 0.05,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.95,
+     "y": 0.05,
+     "z": 0,
+     "w": 0.05,
+     "h": 0.95,
+     "d": 0.05,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.95,
+     "y": 0.05,
+     "z": 0.95,
+     "w": 0.05,
+     "h": 0.95,
+     "d": 0.05,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.1,
+     "z": 0.03,
+     "w": 0.94,
+     "h": 0.015,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.1,
+     "z": 0.03,
+     "w": 0.94,
+     "h": 0.09,
+     "d": 0.02,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.1,
+     "z": 0.95,
+     "w": 0.94,
+     "h": 0.09,
+     "d": 0.02,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.1,
+     "z": 0.03,
+     "w": 0.02,
+     "h": 0.09,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.95,
+     "y": 0.1,
+     "z": 0.03,
+     "w": 0.02,
+     "h": 0.09,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.45,
+     "z": 0.03,
+     "w": 0.94,
+     "h": 0.015,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.45,
+     "z": 0.03,
+     "w": 0.94,
+     "h": 0.09,
+     "d": 0.02,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.45,
+     "z": 0.95,
+     "w": 0.94,
+     "h": 0.09,
+     "d": 0.02,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.45,
+     "z": 0.03,
+     "w": 0.02,
+     "h": 0.09,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.95,
+     "y": 0.45,
+     "z": 0.03,
+     "w": 0.02,
+     "h": 0.09,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.8,
+     "z": 0.03,
+     "w": 0.94,
+     "h": 0.015,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.8,
+     "z": 0.03,
+     "w": 0.94,
+     "h": 0.09,
+     "d": 0.02,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.8,
+     "z": 0.95,
+     "w": 0.94,
+     "h": 0.09,
+     "d": 0.02,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.03,
+     "y": 0.8,
+     "z": 0.03,
+     "w": 0.02,
+     "h": 0.09,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "caja",
+     "x": 0.95,
+     "y": 0.8,
+     "z": 0.03,
+     "w": 0.02,
+     "h": 0.09,
+     "d": 0.94,
+     "c": 1,
+     "m": "metal"
+    },
+    {
+     "f": "cilindro",
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "w": 0.09,
+     "h": 0.05,
+     "d": 0.09,
+     "c": "#2a2a28",
+     "m": "plastico"
+    },
+    {
+     "f": "cilindro",
+     "x": 0,
+     "y": 0,
+     "z": 0.91,
+     "w": 0.09,
+     "h": 0.05,
+     "d": 0.09,
+     "c": "#2a2a28",
+     "m": "plastico"
+    },
+    {
+     "f": "cilindro",
+     "x": 0.91,
+     "y": 0,
+     "z": 0,
+     "w": 0.09,
+     "h": 0.05,
+     "d": 0.09,
+     "c": "#2a2a28",
+     "m": "plastico"
+    },
+    {
+     "f": "cilindro",
+     "x": 0.91,
+     "y": 0,
+     "z": 0.91,
+     "w": 0.09,
+     "h": 0.05,
+     "d": 0.09,
+     "c": "#2a2a28",
+     "m": "plastico"
+    }
+   ]
+  },
+  {
+   "nombre": "ALEX cajonera blanca 36x58",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 65,
+   "ancho": 36,
+   "fondo": 58,
+   "alto": 70,
+   "url": "https://www.ikea.com/es/es/p/alex-cajonera-blanco-00473546/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Cajoneras",
+   "forma": "cajones",
+   "color2": "#f1efea"
+  },
+  {
+   "nombre": "FRIIDROTT cajonera con ruedas blanca 35x40",
+   "tienda": "IKEA",
+   "tipo": "propio",
+   "precio": 39.99,
+   "ancho": 35,
+   "fondo": 40,
+   "alto": 56,
+   "url": "https://www.ikea.com/es/es/p/friidrott-cajonera-con-ruedas-blanco-60609071/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea",
+   "grupo": "Cajoneras",
+   "forma": "cajones",
+   "color2": "#f1efea"
+  },
+  {
+   "nombre": "LILLBERGET cómoda 5 cajones blanca",
+   "tienda": "IKEA",
+   "tipo": "comoda",
+   "precio": 89.99,
+   "ancho": 70,
+   "fondo": 43,
+   "alto": 108,
+   "url": "https://www.ikea.com/es/es/p/lillberget-comoda-5-cajones-blanco-60630478/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "STORKLINTA cómoda 6 cajones blanca 140x50",
+   "tienda": "IKEA",
+   "tipo": "comoda",
+   "precio": 149,
+   "ancho": 140,
+   "fondo": 50,
+   "alto": 75,
+   "url": "https://www.ikea.com/es/es/p/storklinta-comoda-6-cajones-blanco-70627550/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "HEMNES cómoda 3 cajones tinte blanco 108x50",
+   "tienda": "IKEA",
+   "tipo": "comoda",
+   "precio": 199,
+   "ancho": 108,
+   "fondo": 50,
+   "alto": 96,
+   "url": "https://www.ikea.com/es/es/p/hemnes-comoda-3-cajones-tinte-blanco-80424745/",
+   "estilos": [
+    "nordico",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "KLEPPSTAD armario 3 puertas blanco",
+   "tienda": "IKEA",
+   "tipo": "armario",
+   "precio": 129,
+   "ancho": 117,
+   "fondo": 55,
+   "alto": 176,
+   "url": "https://www.ikea.com/es/es/p/kleppstad-armario-con-3-puertas-blanco-00441758/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "BRIMNES armario 3 puertas blanco",
+   "tienda": "IKEA",
+   "tipo": "armario",
+   "precio": 139,
+   "ancho": 117,
+   "fondo": 50,
+   "alto": 190,
+   "url": "https://www.ikea.com/es/es/p/brimnes-armario-con-3-puertas-blanco-40407922/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "MALM estructura de cama blanca (colchón 140x200)",
+   "tienda": "IKEA",
+   "tipo": "cama",
+   "precio": 139,
+   "ancho": 156,
+   "fondo": 209,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/malm-estructura-cama-blanco-s29931596/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "NEIDEN estructura de cama de pino (colchón 90x200)",
+   "tienda": "IKEA",
+   "tipo": "cama",
+   "precio": 49,
+   "ancho": 94,
+   "fondo": 205,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/neiden-estructura-cama-pino-40395245/",
+   "estilos": [
+    "nordico",
+    "japandi",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-29",
+   "color": "#d9b98a"
+  },
+  {
+   "nombre": "SLATTUM cama tapizada gris oscuro (colchón 140x200)",
+   "tienda": "IKEA",
+   "tipo": "cama",
+   "precio": 99.99,
+   "ancho": 144,
+   "fondo": 206,
+   "alto": null,
+   "url": "https://www.ikea.com/es/es/p/slattum-estructura-cama-tapizada-vissle-gris-oscuro-00571245/",
+   "estilos": [
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "industrial"
+   ],
+   "visto": "2026-12-29",
+   "color": "#55585b"
+  },
+  {
+   "nombre": "STRANDMON sillón orejero gris oscuro",
+   "tienda": "IKEA",
+   "tipo": "butaca",
+   "precio": 199,
+   "ancho": 82,
+   "fondo": 96,
+   "alto": 101,
+   "url": "https://www.ikea.com/es/es/p/strandmon-sillon-orejero-nordvalla-gris-oscuro-20343224/",
+   "estilos": [
+    "mid_century",
+    "biblioteca"
+   ],
+   "visto": "2026-12-29"
+  },
+  {
+   "nombre": "EKENÄSET sillón roble/beige",
+   "tienda": "IKEA",
+   "tipo": "butaca",
+   "precio": 229,
+   "ancho": 64,
+   "fondo": 78,
+   "alto": 76,
+   "url": "https://www.ikea.com/es/es/p/ekenaset-sillon-roble-gunnared-beige-60506898/",
+   "estilos": [
+    "mid_century",
+    "japandi"
+   ],
+   "visto": "2026-12-29"
+  },
+  {
+   "nombre": "RENBERGET silla giratoria negra",
+   "tienda": "IKEA",
+   "tipo": "silla",
+   "precio": 59,
+   "ancho": 67,
+   "fondo": 67,
+   "alto": 111,
+   "url": "https://www.ikea.com/es/es/p/renberget-silla-giratoria-bomstad-negro-60493546/",
+   "estilos": [
+    "minimal_oscuro",
+    "gamer_sobrio",
+    "industrial"
+   ],
+   "visto": "2026-12-29"
+  },
+  {
+   "nombre": "UTKLASSNING silla gaming gris/blanco",
+   "tienda": "IKEA",
+   "tipo": "silla",
+   "precio": 149,
+   "ancho": 68,
+   "fondo": 61,
+   "alto": 142,
+   "url": "https://www.ikea.com/es/es/p/utklassning-silla-gaming-grasnas-gris-blanco-80629285/",
+   "estilos": [
+    "gamer_sobrio"
+   ],
+   "visto": "2026-12-29"
+  },
+  {
+   "nombre": "JÄRVFJÄLLET silla con reposabrazos blanca",
+   "tienda": "IKEA",
+   "tipo": "silla",
+   "precio": 249,
+   "ancho": 68,
+   "fondo": 68,
+   "alto": 140,
+   "url": "https://www.ikea.com/es/es/p/jarvfjallet-silla-trabajo-con-reposabrazos-grann-blanco-40521852/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29"
+  },
+  {
+   "nombre": "MALM escritorio blanco 140x65",
+   "tienda": "IKEA",
+   "tipo": "escritorio",
+   "precio": 199,
+   "ancho": 140,
+   "fondo": 65,
+   "alto": 73,
+   "url": "https://www.ikea.com/es/es/p/malm-escritorio-blanco-60214159/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "UTESPELARE escritorio gaming negro 160x80",
+   "tienda": "IKEA",
+   "tipo": "escritorio",
+   "precio": 149,
+   "ancho": 160,
+   "fondo": 80,
+   "alto": 78,
+   "url": "https://www.ikea.com/es/es/p/utespelare-escritorio-gaming-negro-80507627/",
+   "estilos": [
+    "gamer_sobrio",
+    "minimal_oscuro"
+   ],
+   "visto": "2026-12-29",
+   "color": "#2b2522"
+  },
+  {
+   "nombre": "KALLAX estantería blanca 77x39x147",
+   "tienda": "IKEA",
+   "tipo": "estanteria",
+   "precio": 54.99,
+   "ancho": 77,
+   "fondo": 39,
+   "alto": 147,
+   "url": "https://www.ikea.com/es/es/p/kallax-estanteria-blanco-80275887/",
+   "estilos": [
+    "nordico",
+    "japandi"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "HEMNES librería tinte blanco/marrón claro 90x37x197",
+   "tienda": "IKEA",
+   "tipo": "estanteria",
+   "precio": 199,
+   "ancho": 90,
+   "fondo": 37,
+   "alto": 197,
+   "url": "https://www.ikea.com/es/es/p/hemnes-libreria-tinte-blanco-marron-claro-60413502/",
+   "estilos": [
+    "nordico",
+    "biblioteca"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea"
+  },
+  {
+   "nombre": "HEMNES banco blanco 83 cm",
+   "tienda": "IKEA",
+   "tipo": "banco",
+   "precio": 69.99,
+   "ancho": 83,
+   "fondo": 37,
+   "alto": 53,
+   "url": "https://www.ikea.com/es/es/p/hemnes-banco-blanco-50223625/",
+   "estilos": [
+    "nordico",
+    "mediterraneo"
+   ],
+   "visto": "2026-12-29",
+   "color": "#f1efea"
   }
  ]
 }
